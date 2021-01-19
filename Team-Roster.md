@@ -1,4 +1,4 @@
-![my image](/admin/images/group33_logo.png#left)
+![my image](/admin/images/group33_logo.png)
 ## Welcome to Powell's Owls Team Roster ##
 
 ### Members
