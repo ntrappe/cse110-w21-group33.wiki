@@ -4,9 +4,9 @@
 
 ### Members
 
-#### (1) Michael Donaldson
+#### 1. Michael Donaldson
 
-#### (2) Richard Duong
+#### 2. Richard Duong
 
 #### (3) Brandon Liu
 
