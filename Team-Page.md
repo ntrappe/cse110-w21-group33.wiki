@@ -27,4 +27,4 @@ I'm a 4th year and double major in COGS and CS. I've been doing research for abo
 
 #### 8. Futian (Felix) Zhang
  
-#### 9. Zilu Zhu
+#### 9. Zilu (Lulu) Zhu
