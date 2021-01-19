@@ -5,6 +5,11 @@
 ### Members
 
 #### 1. Michael Donaldson
+I'm a 2nd year Computer Science major currently working as a Data Management Assistant for the Scripps Institution of Oceanography, and have future aspirations in software engineering and data analysis.
+
+| UCSD Email        | Github Link                                 | Major(s)         | Minor(s) |
+|-------------------|---------------------------------------------|------------------|----------|
+| mdonalds@ucsd.edu | [donaldsonm](https://github.com/donaldsonm) | Computer Science |          |
 
 #### 2. Richard Duong
 
