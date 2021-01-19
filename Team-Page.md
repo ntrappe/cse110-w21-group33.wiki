@@ -1,4 +1,4 @@
-| ![Flowers](/admin/images/group33_logo.png) | I am text to the right |
+[[https://github.com/ntrappe/cse110-w21-group33/blob/main/admin/images/group33_logo.png|alt=owl]]
 
 ## Team Roster 
 
