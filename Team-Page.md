@@ -18,13 +18,13 @@
 I'm a 4th year and double major in COGS and CS. I've been doing research for about 3 years at UCSD in sensor selection for cognitive decline, supervised machine learning for electronic noses, and, currently, UI/UX and educational studies. Design and art have always been a huge part of my life so I try to incorporate those techniques in traditional software development. 
 
 
-| GitHub Link                           | Major(s)          | Minors(s)   | 
-| ------------------------------------- | ----------------- | ----------- |
-| [ntrappe](https://github.com/ntrappe) | Cognitive Science |             |  
-|                                       | Computer Science  |             |    
+| UCSD Email       | GitHub Link                           | Major(s)          | Minors(s)   | 
+| ---------------- | ------------------------------------- | ----------------- | ----------- |
+| ntrappe@ucsd.edu | [ntrappe](https://github.com/ntrappe) | Cognitive Science |             |  
+|                  |                                       | Computer Science  |             |    
 
 #### 7. Vy Truong
 
-#### 8. Felix Zhang
+#### 8. Futian (Felix) Zhang
  
 #### 9. Zilu Zhu
