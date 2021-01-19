@@ -19,7 +19,13 @@ I'm a 2nd year Computer Science major.
 | UCSD Email     | Github Link                                   | Major(s)         | Minor(s) |
 |----------------|-----------------------------------------------|------------------|----------|
 | bsliu@ucsd.edu | [brandonsliu](https://github.com/brandonsliu) | Computer Science |          |
+
 #### 4. Bryant Shao
+I'm a 3rd year majoring in Bioinformatics. I'm currently working as a Software/QA Engineer Intern at Teledyne RDI.
+
+| UCSD Email     | Github Link                                   | Major(s)         | Minor(s) |
+|----------------|-----------------------------------------------|------------------|----------|
+| bwshao@ucsd.edu | [IntelBear](https://github.com/IntelBear)    | Bioinformatics   |          |
 
 #### 5. Steven Steiner
 
