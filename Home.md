@@ -1,10 +1,8 @@
-# Team Roster #
+## Team Roster ##
 
-## Team Name
+### Members
 
-## Members
-
-### Person 1
+#### Person 1
 
 
-### Person 2
+#### Person 2
