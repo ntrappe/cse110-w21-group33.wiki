@@ -16,6 +16,11 @@
 
 #### (6) Nicole Trappe
 
+| GitHub Link                           | Major(s)          | Minors(s)   | 
+| ------------------------------------- | ----------------- | ----------- |
+| [ntrappe](https://github.com/ntrappe) | Cognitive Science |             |  
+|                                       | Computer Science  |             |    
+
 #### (7) Vy Truong
 
 #### (8) Felix Zhang
