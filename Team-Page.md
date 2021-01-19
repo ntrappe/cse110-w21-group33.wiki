@@ -14,7 +14,11 @@ I'm a 2nd year Computer Science major currently working as a Data Management Ass
 #### 2. Richard Duong
 
 #### 3. Brandon Liu
+I'm a 2nd year Computer Science major.
 
+| UCSD Email     | Github Link                                   | Major(s)         | Minor(s) |
+|----------------|-----------------------------------------------|------------------|----------|
+| bsliu@ucsd.edu | [brandonsliu](https://github.com/brandonsliu) | Computer Science |          |
 #### 4. Bryant Shao
 
 #### 5. Steven Steiner
