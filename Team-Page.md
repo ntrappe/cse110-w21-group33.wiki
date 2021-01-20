@@ -43,3 +43,8 @@ I'm a 4th year and double major in COGS and CS. I've been doing research for abo
 #### 8. Futian (Felix) Zhang
  
 #### 9. Zilu (Lulu) Zhu
+I'm a 3rd year majoring in Bioinformatics. I'm currently working as a Software/QA Engineer Intern at Teledyne RDI.
+
+| UCSD Email     | Github Link                                   | Major(s)         | Minor(s) |
+|----------------|-----------------------------------------------|------------------|----------|
+| zizhu@ucsd.edu | [luluzhu9](https://github.com/luluzhu9)    | Computer Science   | Cognitive Science |
