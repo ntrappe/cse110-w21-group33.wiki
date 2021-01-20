@@ -12,6 +12,10 @@ I'm a 2nd year Computer Science major currently working as a Data Management Ass
 | mdonalds@ucsd.edu | [donaldsonm](https://github.com/donaldsonm) | Computer Science |          |
 
 #### 2. Richard Duong
+I'm a 4th year Cognitive Science major with a specialization in Machine Learning
+| UCSD Email        | Github Link                                 | Major(s)         | Minor(s) |
+|-------------------|---------------------------------------------|------------------|----------|
+| riduong@ucsd.edu. | [riduong](https://github.com/riduong)       | Cognitive Science|          |
 
 #### 3. Brandon Liu
 I'm a 2nd year Computer Science major.
