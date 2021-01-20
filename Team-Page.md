@@ -32,6 +32,11 @@ I'm a 3rd year majoring in Bioinformatics. I'm currently working as a Software/Q
 | bwshao@ucsd.edu | [IntelBear](https://github.com/IntelBear)    | Bioinformatics   |          |
 
 #### 5. Steven Steiner
+I'm a 3rd-year computer science student. I enjoy doing frontend web development, and I'm currently working on the development team for the ACM at UCSD membership portal. This summer, I will be interning at ServiceNow as a Platform UX/UI Engineering.
+
+| UCSD Email     | Github Link                                   | Major(s)         | Minor(s) |
+|----------------|-----------------------------------------------|------------------|----------|
+| sisteine@ucsd.edu | [steets250](https://github.com/steets250)    | Computer Science   |          |
 
 #### 6. Nicole Trappe
 I'm a 4th year and double major in COGS and CS. I've been doing research for about 3 years at UCSD in sensor selection for cognitive decline, supervised machine learning for electronic noses, and, currently, UI/UX and educational studies. Design and art have always been a huge part of my life so I try to incorporate those techniques in traditional software development. 
