@@ -45,7 +45,14 @@ I'm a 4th year and double major in COGS and CS. I've been doing research for abo
 #### 7. Vy Truong
 
 #### 8. Futian (Felix) Zhang
+
+I'm 3rd year Computer Science and Cognitive Science major. I am interested in machine learning and game design. 
  
+| UCSD Email     | Github Link                                   | Major(s)         | Minor(s) |
+|----------------|-----------------------------------------------|------------------|----------|
+| f6zhang@ucsd.edu | [f6zhang](https://github.com/f6zhang)       | Computer Science |          |
+|                |                                               | Cognitive Science |         |
+
 #### 9. Zilu (Lulu) Zhu
 I'm a 3rd year Computer Science major, but I'm interested in UI/UX Design as well!
 
