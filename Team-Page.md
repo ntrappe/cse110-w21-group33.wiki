@@ -48,7 +48,10 @@ I'm a 4th year and double major in COGS and CS. I've been doing research for abo
 |                  |                                       | Computer Science  |             |    
 
 #### 7. Vy Truong
-
+I am a 4th year, Math-Computer Science major. I am interested in back-end web development, and cryptography.
+| UCSD Email     | Github Link                                   | Major(s)         | Minor(s) |
+|----------------|-----------------------------------------------|------------------|----------|
+| vntruong@ucsd.edu | [TurtleNinja](https://github.com/TurtleNinja)    | Math-Computer Science   |          |
 #### 8. Futian (Felix) Zhang
 
 I'm 3rd year Computer Science and Cognitive Science major. I am interested in machine learning and game design. 
