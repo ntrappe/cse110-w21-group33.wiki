@@ -70,8 +70,4 @@ I'm a 3rd year Computer Science major, but I'm interested in UI/UX Design as wel
 
 ## Team Video
 
- <video width="320" height="240" controls>
-  <source src="/admin/videos/teamintro.mp4" type="video/mp4">
-
-Your browser does not support the video tag.
-</video> 
+Click [here](https://github.com/ntrappe/cse110-w21-group33/blob/main/admin/videos/teamintro.mp4) to watch the team into video.
