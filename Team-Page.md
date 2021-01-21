@@ -72,6 +72,6 @@ I'm a 3rd year Computer Science major, but I'm interested in UI/UX Design as wel
 
 ## Team Video
 
-Click [here](https://github.com/ntrappe/cse110-w21-group33/blob/main/admin/videos/teamintro.mp4) to watch the team intro video.
+[![YouTube Intro Vid](teamintro_placeholder.png)](https://youtu.be/3cAvonJy-yg "Team Intro")
 
-[![Audi R8](http://img.youtube.com/vi/KOxbO0EI4MA/0.jpg)](https://www.youtube.com/watch?v=KOxbO0EI4MA "Audi R8")
+Click [here](https://github.com/ntrappe/cse110-w21-group33/blob/main/admin/videos/teamintro.mp4) to access the stored mp4 version.
