@@ -68,6 +68,8 @@ I'm a 3rd year Computer Science major, but I'm interested in UI/UX Design as wel
 |----------------|-----------------------------------------------|------------------|----------|
 | zizhu@ucsd.edu | [luluzhu9](https://github.com/luluzhu9)    | Computer Science   | Cognitive Science |
 
+---
+
 ## Team Video
 
 Click [here](https://github.com/ntrappe/cse110-w21-group33/blob/main/admin/videos/teamintro.mp4) to watch the team intro video.
