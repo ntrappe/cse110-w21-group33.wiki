@@ -35,8 +35,17 @@
     - Scans through Javascript files, automatically generating clean documentation for commented functions and classes that is easily accessible and understandable by the team
     - STATUS: Done
 
-Workflow Diagram:\
+## [Demo Video](https://github.com/ntrappe/cse110-w21-group33/blob/main/specs/ci_cd_docs/PipelineDemo.mp4)  
 ![CI/CD Diagram](https://github.com/ntrappe/cse110-w21-group33/blob/main/specs/ci_cd_docs/CI-CD%20Phase%201%20Diagram.png)
 
-Demo Video:\
-[Demo Video](https://github.com/ntrappe/cse110-w21-group33/blob/main/specs/ci_cd_docs/PipelineDemo.mp4)
+## GitHub Pipeline Walkthrough
+1. An issue is generated on GitHub, with a specified title, description, images (if necessary), and is assigned to a team member/pair and labeled with a story point count.
+
+2. When developing, the member/pair should start by creating a new branch off of master, and naming it with a general description of what that branch will be used for (e.g. timer-fixes if they were adressing a bug in the timer).
+
+3. All commits should be made to that branch. When they are done coding, they should open a PR. The PR description should contain the phrase “Resolves #XX.” where the XX is replaced with the issue number that corresponds with the task that they’ve worked on. The member/pair should assign the issue to themselves, label the PR as needing review, and request review from at least one other member/pair.
+
+4. The requested reviewing party should review the code changed in the PR, and ensure that it addresses the issue it is connected to. If the reviewing party deems the PR to be good to go, they should both label the PR as approved, and approve it through GitHub. If they don’t approve the changes, they should mark the PR as reviewed with comments, and comment their concerns using either GitHub’s reviewal option or by commenting on the PR.
+
+5. After a PR is reviewed, the owner(s) of the PR should merge it into the master branch.
+
