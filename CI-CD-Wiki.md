@@ -34,3 +34,9 @@
     - User needs to manually comment Javascript code according to JSDocs requirements
     - Scans through Javascript files, automatically generating clean documentation for commented functions and classes that is easily accessible and understandable by the team
     - STATUS: Done
+
+Workflow Diagram:\
+![CI/CD Diagram](https://github.com/ntrappe/cse110-w21-group33/blob/main/specs/ci_cd_docs/CI-CD%20Phase%201%20Diagram.png)
+
+Demo Video:\
+[Demo Video](https://github.com/ntrappe/cse110-w21-group33/blob/main/specs/ci_cd_docs/PipelineDemo.mp4)
