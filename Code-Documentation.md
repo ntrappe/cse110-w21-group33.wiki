@@ -11,16 +11,16 @@
 *Note the spacing between characters and placement of curly braces*. <br/>
 **Loops:**
 ```javascript
-  for (int i = 0; i < len; i++) {
-      // do something
-  }
+for (int i = 0; i < len; i++) {
+    // do something
+}
 ```
 
 **Functions:**
 ```javascript
-  function helloWorld() {
-      // do something
-  }
+function helloWorld() {
+    // do something
+}
 ```
 
 ### Code Commenting
