@@ -8,7 +8,7 @@
   - can use single character variables, `i, k, j` in loops only
  
 ### Code Standards
-*Note the spacing between characters and placement of curly braces*.
+*Note the spacing between characters and placement of curly braces*. <br/>
 **Loops:**
 ```javascript
   for (int i = 0; i < len; i++) {
@@ -21,4 +21,17 @@
   function helloWorld() {
       // do something
   }
+```
+
+### Code Commenting
+```javascript
+/**
+ * Add two numbers together
+ * @param  {Number} num1 The first number
+ * @param  {Number} num2 The second number
+ * @return {Number}      The total of the two numbers
+ */
+var addTwoNumbers = function (num1, num2) {
+	return num1 + num2;
+};
 ```
