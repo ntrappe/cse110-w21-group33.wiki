@@ -23,6 +23,15 @@ function helloWorld() {
 }
 ```
 
+**Conditionals:**
+```javascript
+if (var == 0) {
+    // do something
+} else {
+   // do other thing
+}
+```
+
 ### Code Commenting
 ```javascript
 /**
