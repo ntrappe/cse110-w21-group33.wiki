@@ -25,13 +25,14 @@
 	- Dispatched when timer hits 0:00
 - `timerReset()`
 	- Dispatched when timer is reset
-- `displayTime()` <br/>
-        - Dispatched whenever timer is reset or ticking down
-- `setStartButton()` <br/>
-        - Dispatched when user clicks on 'Reset' version of button AND when timer hits 0:00
-- `setResetButton()` <br/>
+- `displayTime()`
+	- Dispatched when timer is reset or ticking
+- `tick()`
+	- Routinely called under setInterval to decrement timer
+- `setStartButton()` 
         - Dispatched when user clicks on 'Start'
-
+- `setResetButton()`
+	- Dispatched when user clicks on 'Reset' version of button AND when timer hits 0:00
 
 ## `<Settings/>`
 
