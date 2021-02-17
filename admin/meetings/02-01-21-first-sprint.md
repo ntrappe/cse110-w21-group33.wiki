@@ -83,17 +83,17 @@
  - did the 5 Why's to ensure the main features were user-focused
   
  #### Wireframing
- - did wireframing (flow diagram-ish) in meeting and stored [here](https://github.com/ntrappe/cse110-w21-group33/tree/main/specs)
+ - did wireframing (flow diagram-ish) in meeting and stored [here](https://github.com/ntrappe/cse110-w21-group33/tree/main/specs) [RETRACTED NO LONGER STORED HERE]
  - the options in settings are very temporary and basically placeholders for now
  
- ![wire1](/specs/wireframe_1.png)
- ![wire2](/specs/wireframe_2.png)
+ ![wire1](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/wireframe_1.png)
+ ![wire2](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/wireframe_2.png)
  
 ---
 
 #### Old Event Handler
 
-![event](images/event_hander.png)
+![event](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/event_hander.png)
 
 ---
 

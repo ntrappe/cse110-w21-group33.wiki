@@ -8,7 +8,7 @@
 
 
 ### Prep
-If you're very confused about what's currently happening, review the [meeting notes](https://github.com/ntrappe/cse110-w21-group33/blob/main/admin/meetings/02-01-21-first-sprint.md) from Monday. Since we'll be pairing up, these initial tasks have been assigned to temporary pairs. After this session, we will evaluate whether these pairs work well.
+If you're very confused about what's currently happening, review the [meeting notes](https://github.com/ntrappe/cse110-w21-group33/wiki/02-01-21-first-sprint) from Monday. Since we'll be pairing up, these initial tasks have been assigned to temporary pairs. After this session, we will evaluate whether these pairs work well.
 - CSS reset: site forces own styles to ensure that all 3 browsers display things the same way
  
 ---
@@ -134,7 +134,7 @@ Def TBD
 
 ALSO go to **Projects** > **Pomodoro Timer** > **Setup Sprint (To Do)** and add your name to the specific note with the task that matches the one you chose above.
 
-![project_todo](images/project_cards.png)
+![project_todo](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/project_cards.png)
 
 ---
 

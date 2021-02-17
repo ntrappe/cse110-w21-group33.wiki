@@ -8,7 +8,7 @@
 
 
 ### Major Deadlines
-1. Push work on [Exercise 1](https://github.com/ntrappe/cse110-w21-group33/blob/main/admin/exercises/exercise1.md) by **Tuesday (01/26) at 10pm**.
+1. Push work on [Exercise 1](https://github.com/ntrappe/cse110-w21-group33/wiki/exercise1) by **Tuesday (01/26) at 10pm**.
 2. If you would prefer to write up your own thoughts or use another tool, submit those to `admin/exercises` by **Tuesday (01/26) at 10pm**.
 3. [Brainstorming Activity](https://canvas.ucsd.edu/courses/21783/assignments/259318) due **this Sunday**.
 

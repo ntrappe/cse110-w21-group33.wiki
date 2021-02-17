@@ -14,5 +14,6 @@
     - [02-01-21-first-sprint.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-01-21-first-sprint.md)
     - [02-04-21-first-sprint-part2.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-01-21-first-sprint.md)
     - [02-08-21-Pipeline-Part1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-08-21-Pipeline-Part1.md)
+    - [02-11-21-exploratory-programming.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-11-21-exploratory-programming.md)
 2. ADRs <br/>
     - [0000-template.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0000-template)
