@@ -16,6 +16,13 @@
 	 - Should have no effect when timer is currently running
  - `stopTimer()`
 	 - Stops the timer if it's running while the Finish button is pressed
+- `setResetButton()`
+	- Sets button to 'Reset' when user clicks on 'Start'
+- `setStartButton()`
+	- Sets button to 'Start' when user clicks on 'Reset' AND when timer hits 0:00
+- `displayTime()`
+	- Displays current time on screen
+	- Dispatched when timer is reset or ticking
  
  ### Events / Outputs
 
@@ -25,14 +32,10 @@
 	- Dispatched when timer hits 0:00
 - `timerReset()`
 	- Dispatched when timer is reset
-- `displayTime()`
-	- Dispatched when timer is reset or ticking
 - `tick()`
 	- Routinely called under setInterval to decrement timer
-- `setStartButton()` 
-        - Dispatched when user clicks on 'Start'
-- `setResetButton()`
-	- Dispatched when user clicks on 'Reset' version of button AND when timer hits 0:00
+
+
 
 ## `<Settings/>`
 
