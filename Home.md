@@ -4,7 +4,15 @@
 
 
 ### Navigation
-1. Meeting Notes <br/>
+1. [Glossary](https://github.com/ntrappe/cse110-w21-group33/wiki/glossary)
+2. [Roadmap](https://github.com/ntrappe/cse110-w21-group33/wiki/roadmap)
+3. [Components](https://github.com/ntrappe/cse110-w21-group33/wiki/components)
+4. [Team Contracts](https://github.com/ntrappe/cse110-w21-group33/tree/main/media/pdfs)
+5. [CI-CD-Wiki](https://github.com/ntrappe/cse110-w21-group33/wiki/CI-CD-Wiki)
+6. Documentation Standards
+    - [Google Styles](https://github.com/ntrappe/cse110-w21-group33/wiki/styling)
+    - [Code Standards](https://github.com/ntrappe/cse110-w21-group33/wiki/Code-Documentation)
+7. Meeting Notes <br/>
     - [01-18-21-sample.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-18-21-sample) <br/>
     - [01-19-21-kickoff.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-19-21-kickoff) <br/>
     - [01-22-21-mentor.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-22-21-mentor)
@@ -15,12 +23,16 @@
     - [02-04-21-first-sprint-part2.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-01-21-first-sprint)
     - [02-08-21-Pipeline-Part1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-08-21-Pipeline-Part1)
     - [02-11-21-exploratory-programming.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-11-21-exploratory-programming)
-2. ADRs <br/>
+5. ADRs <br/>
     - [0000-template.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0000-template)
     - [0001-mvpfeatures.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0001-mvpfeatures)
     - [0002-collaboration-practice.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0002-collaboration-practice)
     - [0003-UI-Design-Settings.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0003-UI-Design-Settings)
     - [0004-button-design.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0004-button-design)
-    - [0005-background-change.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0004-background-change)
+    - [0005-background-change.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0005-background-change)
     - [0006-timer-position.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0006-timer-position)
     - [0007-finish-button.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0007-finish-button)
+6. UIs <br/>
+    - [Interface Designs](https://github.com/ntrappe/cse110-w21-group33/wiki/interface-designs)
+    - [Color Choices](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/pdfs/Potential%20Color%20Choices.pdf)
+
