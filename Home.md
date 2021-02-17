@@ -39,5 +39,14 @@
 10. User Stories <br/>
     - [Personas](https://github.com/ntrappe/cse110-w21-group33/wiki/personas)
     - [Stories](https://github.com/ntrappe/cse110-w21-group33/wiki/user_stories)
+11. Market Research
+    - [exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/exercise1)  
+    - [Brandon-exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/brandon-exercise1)
+    - [Bryant-exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/bryant-exercise1)
+    - [Felix-exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/Felix-exercise1)
+    - [Lulu-exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/lulu-exercise1)
+    - [Nicole-exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/nicole-exercise1)
+    - [Steven-exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/steven-exercise1)
+
 
 
