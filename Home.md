@@ -21,3 +21,6 @@
     - [0002-collaboration-practice.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0002-collaboration-practice)
     - [0003-UI-Design-Settings.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0003-UI-Design-Settings)
     - [0004-button-design.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0004-button-design)
+    - [0005-background-change.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0004-background-change)
+    - [0006-timer-position.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0006-timer-position)
+    - [0007-finish-button.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0007-finish-button)
