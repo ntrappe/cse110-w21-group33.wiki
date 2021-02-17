@@ -17,3 +17,7 @@
     - [02-11-21-exploratory-programming.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-11-21-exploratory-programming)
 2. ADRs <br/>
     - [0000-template.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0000-template)
+    - [0001-mvpfeatures.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0001-mvpfeatures)
+    - [0002-collaboration-practice.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0002-collaboration-practice)
+    - [0003-UI-Design-Settings.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0003-UI-Design-Settings)
+    - [0004-button-design.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0004-button-design)
