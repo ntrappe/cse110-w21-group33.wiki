@@ -4,6 +4,8 @@
 
 [[https://github.com/ntrappe/cse110-w21-group33/blob/main/img/group33_header.png|alt=header_owl]]
 
+![owl_header](https://github.com/ntrappe/cse110-w21-group33/blob/main/group33_header.png)
+
 
 ### Navigation
 1. Meeting Notes <br/>
