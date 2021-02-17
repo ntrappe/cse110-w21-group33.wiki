@@ -1,6 +1,6 @@
 ## Wiki Structure
 
-![logo](group33_logo.png)
+![logo](https://github.com/ntrappe/cse110-w21-group33/group33_header.png)
 
 ### Navigation
 1. Meeting Notes <br/>
