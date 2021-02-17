@@ -23,7 +23,7 @@
     - [02-04-21-first-sprint-part2.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-01-21-first-sprint)
     - [02-08-21-Pipeline-Part1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-08-21-Pipeline-Part1)
     - [02-11-21-exploratory-programming.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-11-21-exploratory-programming)
-5. ADRs <br/>
+8. ADRs <br/>
     - [0000-template.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0000-template)
     - [0001-mvpfeatures.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0001-mvpfeatures)
     - [0002-collaboration-practice.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0002-collaboration-practice)
@@ -32,7 +32,12 @@
     - [0005-background-change.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0005-background-change)
     - [0006-timer-position.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0006-timer-position)
     - [0007-finish-button.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0007-finish-button)
-6. UIs <br/>
+9. UIs <br/>
     - [Interface Designs](https://github.com/ntrappe/cse110-w21-group33/wiki/interface-designs)
     - [Color Choices](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/pdfs/Potential%20Color%20Choices.pdf)
+    - [Miro Brainstorm](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/pdfs/brainstorm-miro-board.pdf)
+10. User Stories <br/>
+    - [Personas](https://github.com/ntrappe/cse110-w21-group33/wiki/personas)
+    - [Stories](https://github.com/ntrappe/cse110-w21-group33/wiki/user_stories)
+
 
