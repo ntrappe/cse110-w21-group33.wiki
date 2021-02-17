@@ -11,9 +11,9 @@ Before you forgot them, list all your thoughts and creative ideas on the Pomodor
 ### :tomato: &nbsp; PART 2 <br/>
 Timer: [PomoFocus](https://pomofocus.io/)  <br/>
 
-![PomoFocus main](/admin/exercises/nicole_images/work_mode.png) <br/> 
+![PomoFocus main](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/work_mode.png) <br/> 
 ---
-![PomoFocus break](/admin/exercises/nicole_images/break_mode.png) <br/>
+![PomoFocus break](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/break_mode.png) <br/>
 
 ---
 
