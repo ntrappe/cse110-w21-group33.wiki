@@ -1,0 +1,124 @@
+
+# Pomodoro Timer Web Component Structure
+
+## `<Timer/>`
+
+### Contents
+
+ - Mode
+ - Time Indicator
+ - Start/Reset Button
+
+### Methods / Inputs
+
+ - `setMode(title: string, min: number, sec: number)`
+	 - Set the timer mode and length
+	 - Should have no effect when timer is currently running
+ - `stopTimer()`
+	 - Stops the timer if it's running while the Finish button is pressed
+ 
+ ### Events / Outputs
+
+- `timerStart()`
+	- Dispatched when timer begins
+- `timerFinish()`
+	- Dispatched when timer hits 0:00
+- `timerReset()`
+	- Dispatched when timer is reset
+
+## `<Settings/>`
+
+### Contents
+
+ - Sliding Display
+ - Various Settings
+
+### Methods / Inputs
+
+ - `enableSettings()`
+	 - Allows settings to be opened (used when timer is stopped)
+ - `disableSettings()`
+	 - Prevents settings from being opened (used when timer is running)
+ 
+ ### Events / Outputs
+
+- `calmSet()`
+	- Dispatched when calm setting is changed
+- `volumeSet()`
+	- Dispatched when volume level is changed
+- `soundSet()`
+	- Dispatched when sound selection is changed
+- `muteSet()`
+	- Dispatched when mute setting is changed
+	
+## `<Info/>`
+
+### Contents
+
+ - Informational Display
+
+### Methods / Inputs
+
+ - `enableInfo()`
+	 - Allows info to be opened (used when timer is stopped)
+ - `disableInfo()`
+	 - Prevents info from being opened (used when timer is running)
+
+## `<Finish/>`
+
+### Contents
+
+ - Modal Display
+ - Statistics for the current day
+
+### Methods / Inputs
+
+- `showModal(// stats provided here)`
+	- Display modal with given statistics
+ 
+ ### Events / Outputs
+
+- `modalRequest()`
+	- Causes timer to stop if it's currently in progress
+
+## `Control`
+
+### Contents
+
+ - Counters for pomos completed for long break, pomos completed in total
+ - Loads settings from storage and updates settings component accordingly
+
+### Functions
+
+- `onLoad() // Whatever method is called when page loads`
+	- `Timer.setMode("Pomodoro", 25, 0);`
+- `Timer.addEventListener("timerStart")`
+	- `Info.disableInfo();`
+	- `Settings.disableSettings();`
+- `Timer.addEventListener("timerFinish")`
+	- `// Update counters`
+	- `Timer.setMode("Short Break", 5, 0);`
+	- `Info.enableInfo();`
+	- `Settings.enableSettings();`
+- `Timer.addEventListener("timerReset")`
+	- `Info.enableInfo();`
+	- `Settings.enableSettings();`
+- `Modal.addEventListener("modalRequest")`
+	- `Info.enableInfo();`
+	- `Settings.enableSettings();`
+	- `Timer.stopTimer();`
+	- `Modal.showModal();`
+
+## `Storage`
+
+### Contents
+
+ - Acts as interface for localStorage
+
+### Methods / Inputs
+
+- TBD
+ 
+ ### Events / Outputs
+
+- TBD
