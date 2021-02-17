@@ -25,3 +25,4 @@ Chosen option: "center of the page", because it emphasizes the importance of Pom
 ## Links
 
 * [ADR-0003] (0003-UI-Design-Settings.md) <!-- example: Refined by [ADR-0005](0005-example.md) -->
+
