@@ -10,6 +10,7 @@ What features could we add to the app that would emphasize productivity and diff
 ## Considered Options
 
 * Work session feature disabling
+No other options discussed
 
 ## Decision Outcome
 
