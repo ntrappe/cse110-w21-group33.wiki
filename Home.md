@@ -32,6 +32,9 @@
     - [0005-background-change.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0005-background-change)
     - [0006-timer-position.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0006-timer-position)
     - [0007-finish-button.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0007-finish-button)
+    - [0008-feature-disabling.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0008-feature-disabling)
+    - [0009-browser-tab-features.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0009-browser-tab-features)
+
 9. UIs <br/>
     - [Interface Designs](https://github.com/ntrappe/cse110-w21-group33/wiki/interface-designs)
     - [Color Choices](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/pdfs/Potential%20Color%20Choices.pdf)
