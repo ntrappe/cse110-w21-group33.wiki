@@ -40,7 +40,7 @@ if (var == 0) {
  * @param  {Number} num2 The second number
  * @return {Number}      The total of the two numbers
  */
-var addTwoNumbers = function (num1, num2) {
+const addTwoNumbers = (num1, num2) => {
 	return num1 + num2;
 };
 ```
