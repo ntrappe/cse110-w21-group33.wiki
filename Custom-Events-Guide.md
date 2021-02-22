@@ -93,3 +93,23 @@ finish.addEventListener('modalRequest', (event) => {
     console.log('modalRequest', event.detail.count()); // The data is accessible at 
 })
 ```
+
+## Quick Note on Functions
+
+JS has two ways of declaring functions:
+
+```js
+function test() {
+
+}
+```
+
+and
+
+```js
+test = () => {
+
+}
+```
+
+The second method, commonly referred to as an "arrow function", is able to access this `this` variable of surrounding code. It's needed for these examples so that the event and other variables can be access correctly. This doesn't match the function style we have set for our overall codebase, so only use the arrow functions if you also need to access the `this` variable.
