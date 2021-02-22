@@ -34,8 +34,9 @@
 	- Dispatched when timer hits 0:00
 - `timerReset()`
 	- Dispatched when timer is reset
-- `tick()`
+- `tick() -> timeRemaining: number`
 	- Routinely called under setInterval to decrement timer
+	- Returns the number of seconds remaining
 
 
 
