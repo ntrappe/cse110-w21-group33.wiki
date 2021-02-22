@@ -86,7 +86,7 @@
 
 - `showModal(pomodoroCount: number: shortCount: number, longCount: number, productiveTime: number)`
 	- Display modal with given statistics
-	- Productive time is in seconds, needs to be converted to minutes + seconds
+	- Productive time is in minutes
  
  ### Events / Outputs
 
