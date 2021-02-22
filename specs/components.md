@@ -14,13 +14,15 @@
  - `setMode(title: string, min: number, sec: number)`
 	 - Set the timer mode and length
 	 - Should have no effect when timer is currently running
+ - `setProgress(progress: number)`
+	 - Set the number of progress dots, between 0 and 4
  - `stopTimer()`
 	 - Stops the timer if it's running while the Finish button is pressed
-- `setResetButton()`
+ - `setResetButton()`
 	- Sets button to 'Reset' when user clicks on 'Start'
-- `setStartButton()`
+ - `setStartButton()`
 	- Sets button to 'Start' when user clicks on 'Reset' AND when timer hits 0:00
-- `displayTime()`
+ - `displayTime()`
 	- Displays current time on screen
 	- Dispatched when timer is reset or ticking
  
