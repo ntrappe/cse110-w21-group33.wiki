@@ -7,12 +7,14 @@
 1. [Glossary](https://github.com/ntrappe/cse110-w21-group33/wiki/glossary)
 2. [Roadmap](https://github.com/ntrappe/cse110-w21-group33/wiki/roadmap)
 3. [Components](https://github.com/ntrappe/cse110-w21-group33/wiki/components)
-4. [Team Contracts](https://github.com/ntrappe/cse110-w21-group33/tree/main/media/pdfs)
-5. [CI-CD-Wiki](https://github.com/ntrappe/cse110-w21-group33/wiki/CI-CD-Wiki)
-6. Documentation Standards
+    - [Components Structure Overview](https://github.com/ntrappe/cse110-w21-group33/wiki/Components-Structure)
+4. [Events Guide](https://github.com/ntrappe/cse110-w21-group33/wiki/Custom-Events-Guide)
+5. [Team Contracts](https://github.com/ntrappe/cse110-w21-group33/tree/main/media/pdfs)
+6. [CI-CD-Wiki](https://github.com/ntrappe/cse110-w21-group33/wiki/CI-CD-Wiki)
+7. Documentation Standards
     - [Google Styles](https://github.com/ntrappe/cse110-w21-group33/wiki/styling)
     - [Code Standards](https://github.com/ntrappe/cse110-w21-group33/wiki/Code-Documentation)
-7. Meeting Notes <br/>
+8. Meeting Notes <br/>
     - [01-18-21-sample.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-18-21-sample) <br/>
     - [01-19-21-kickoff.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-19-21-kickoff) <br/>
     - [01-22-21-mentor.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-22-21-mentor)
@@ -24,7 +26,7 @@
     - [02-08-21-Pipeline-Part1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-08-21-Pipeline-Part1)
     - [02-11-21-exploratory-programming.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-11-21-exploratory-programming)
     - [02-18-21-endsprint1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-18-21-endsprint1)
-8. ADRs <br/>
+9. ADRs <br/>
     - [0000-template.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0000-template)
     - [0001-mvpfeatures.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0001-mvpfeatures)
     - [0002-collaboration-practice.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0002-collaboration-practice)
@@ -36,14 +38,14 @@
     - [0008-feature-disabling.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0008-feature-disabling)
     - [0009-browser-tab-features.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0009-browser-tab-features)
 
-9. UIs <br/>
+10. UIs <br/>
     - [Interface Designs](https://github.com/ntrappe/cse110-w21-group33/wiki/interface-designs)
     - [Color Choices](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/pdfs/Potential%20Color%20Choices.pdf)
     - [Miro Brainstorm](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/pdfs/brainstorm-miro-board.pdf)
-10. User Stories <br/>
+11. User Stories <br/>
     - [Personas](https://github.com/ntrappe/cse110-w21-group33/wiki/personas)
     - [Stories](https://github.com/ntrappe/cse110-w21-group33/wiki/user_stories)
-11. Market Research
+12. Market Research
     - [exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/exercise1)  
     - [Brandon-exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/brandon-exercise1)
     - [Bryant-exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/bryant-exercise1)
