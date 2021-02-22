@@ -1,5 +1,8 @@
-
 # Pomodoro Timer Web Component Structure
+
+`Methods / Inputs` should be implemented by using functions in the component.
+
+`Events / Outputs` should be implemented by adding a custom event, and dispatching it when the specified item occurs.
 
 ## `<Timer/>`
 
