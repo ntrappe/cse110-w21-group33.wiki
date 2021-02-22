@@ -84,9 +84,10 @@
 
 ### Methods / Inputs
 
-- `showModal(pomodoroCount: number: shortCount: number, longCount: number, productiveTime: number)`
+- `showModal(pomodoroCount: number: shortCount: number, longCount: number, productiveTime: number, interruptedCount: number)`
 	- Display modal with given statistics
 	- Productive time is in minutes
+	- Interrupted count only reflects interrupted Pomodoro sessions 
  
  ### Events / Outputs
 
