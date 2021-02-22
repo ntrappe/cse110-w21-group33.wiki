@@ -18,7 +18,7 @@ for (int i = 0; i < len; i++) {
 
 **Functions:**
 ```javascript
-function helloWorld() {
+const helloWorld = () => {
     // do something
 }
 ```
