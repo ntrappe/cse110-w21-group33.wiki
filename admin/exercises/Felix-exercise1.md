@@ -54,18 +54,18 @@ A bunch of random online Pomodoro timers have been listed. Please choose one (or
 3. How did the app notify you to switch? Did you get a notification? A sound? Something in your browser? Notification in the browers.
 
 #### Break Session
-1. How did you know if it was a short or long break?
-2. Were you given the option of (a) skipping a break, (b) short break, (c) long break? Or did you have no choice?
-3. What **cues** indicated it was break time? For example, *visual cues* can include a change of color or a label of "break time"; *audio cues* could consist of the sound of ocean waves.
+1. How did you know if it was a short or long break? By the label
+2. Were you given the option of (a) skipping a break, (b) short break, (c) long break? Or did you have no choice? a)
+3. What **cues** indicated it was break time? For example, *visual cues* can include a change of color or a label of "break time"; *audio cues* could consist of the sound of ocean waves. The color turns green and the audio played.
 
 #### End
-1. How did you end your session?
-2. Did you see how many Pomodoros you accomplished? If so, how was this provided?
+1. How did you end your session? Stop button
+2. Did you see how many Pomodoros you accomplished? If so, how was this provided? There is a stat button provided
 
 #### Final Thoughts
-1. What are 3 pros of this app?
-2. What are 3 cons of this app?
-3. Would you use this app again?
+1. What are 3 pros of this app? The color is good. Time left displays in tab. Introduction of Pomodoro below.
+2. What are 3 cons of this app? UI is heavy. You can pause the timer. Need to log in.
+3. Would you use this app again? No
 
 #### Additional Comments
 Add annotations, images, etc.
