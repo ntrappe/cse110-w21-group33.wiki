@@ -14,8 +14,8 @@
 
 ### Methods / Inputs
 
- - `setMode(title: string, min: number, sec: number)`
-	 - Set the timer mode and length
+ - `setMode(min: number, mode: string)`
+	 - Set the timer length and mode
 	 - Should have no effect when timer is currently running
  - `setProgress(progress: number)`
 	 - Set the number of progress dots, between 0 and 4
@@ -137,6 +137,21 @@
 ### Methods / Inputs
 
 - TBD
+ 
+ ### Events / Outputs
+
+- TBD
+
+## `Tab`
+
+### Contents
+
+ - Displays information about the mode and the time remaining
+
+### Methods / Inputs
+
+- `setCalm(calm: boolean)`
+	 - Determines if the seconds should be included in the tab
  
  ### Events / Outputs
 
