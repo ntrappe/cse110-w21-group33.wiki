@@ -163,7 +163,7 @@
 
 ### Contents
 
- - Displays information about the mode and the time remaining
+ - Plays sounds when a time session is complete
 
 ### Methods / Inputs
 
