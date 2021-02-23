@@ -158,3 +158,23 @@
  ### Events / Outputs
 
 - TBD
+
+## `Sound`
+
+### Contents
+
+ - Displays information about the mode and the time remaining
+
+### Methods / Inputs
+
+- `enableSound(enabled: boolean)`
+	 - Determines if the sound should be played
+- `playSound()`
+	 - The sound should be played if sound is currently enabled
+- `setSound(sound: string)`
+	 - Set the location of the sound to be played
+
+ 
+ ### Events / Outputs
+
+- None
