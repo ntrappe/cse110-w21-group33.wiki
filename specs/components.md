@@ -28,6 +28,8 @@
  - `display()`
 	- Displays current time on screen
 	- Dispatched when timer is reset or ticking
+- `setCalm(calm: boolean)`
+	 - Determines if the seconds should be included in the tab
  
  ### Events / Outputs
 
