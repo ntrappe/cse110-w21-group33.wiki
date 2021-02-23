@@ -28,7 +28,7 @@
  - `display()`
 	- Displays current time on screen
 	- Dispatched when timer is reset or ticking
-- `setTimer(min: number, mode: number)`
+- `setTimer(min: number, mode: string)`
 	 - Sets the number of minutes on the clock and which mode to display
 - `setCalm(calm: boolean)`
 	 - Determines if the seconds should be included in the tab
