@@ -53,7 +53,7 @@ Michael created a custom finish button component with shadow DOM elements for th
 
 Vy created elements for displaying the session statistics. Added a function that accepts session statistics from the central control and renders it onto the lightbox. Tested and created documentation for the component.
 
-![Lightbox Code](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/Vy-lightbox-code.png)
+![Lightbox Code](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/vy-lightbox-code.png)
 
 ![Finish Button](https://media3.giphy.com/media/bha2JzRVMRr8Aq57A4/giphy.gif)
 
