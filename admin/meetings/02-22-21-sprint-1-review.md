@@ -19,6 +19,8 @@ _Here are a few comments that group members made about the overall success and a
 
 > I feel like something that worked well in our work process was the meetings since it gave us a chance to look over each other's code and give live feedback rather than waiting for a pull request. I think our major roadblock was that we didn't have a clear idea of how we wanted to structure our Pomodoro timer.  I personally need to improve on following the linting format and get better at following the timer structure that we agreed upon.
 
+> I think our design process early on was very solid, and will definitely make integration more smooth. I do feel that a major roadblock was people not knowing what to do in between meetings, and not establishing more definitive deadlines for work. Our unit testing and integration definitely needs to speed up in sprint 2, and people need to start writing their own basic unit tests for JS code
+
 ## Individual Contributions Review
 **Note:** In case this doc is missing information, images, or gifs, everything is available at this [Google Doc](https://docs.google.com/document/d/1YuogkY76l08dNCEJ5e5ED7QN4pOc4eNwU28mooD6a_k/edit#).
 
