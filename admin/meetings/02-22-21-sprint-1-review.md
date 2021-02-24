@@ -20,6 +20,7 @@ _Here are a few comments that group members made about the overall success and a
 > I feel like something that worked well in our work process was the meetings since it gave us a chance to look over each other's code and give live feedback rather than waiting for a pull request. I think our major roadblock was that we didn't have a clear idea of how we wanted to structure our Pomodoro timer.  I personally need to improve on following the linting format and get better at following the timer structure that we agreed upon.
 
 ## Individual Contributions Review
+**Note:** In case this doc is missing information, images, or gifs, everything is available at this [Google Doc](https://docs.google.com/document/d/1YuogkY76l08dNCEJ5e5ED7QN4pOc4eNwU28mooD6a_k/edit#).
 
 ### *Component Structure* 
 Steven led the team in adopting a web component based structure for the project. This included determining the callable functions and custom events for each of the individual components. All of these components were documented in the repository, so that team members could use this as a reference for their individual parts. 
