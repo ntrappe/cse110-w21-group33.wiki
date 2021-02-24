@@ -60,10 +60,15 @@ Vy created elements for displaying the session statistics. Added a function that
 ### Info Page
 Vy created a component to display the information page. The component includes a button ‘Info’ to open a light box containing information. The modal window has a button to close the lightbox but you can also click outside of the lightbox to close it. The component also has functions to enable and disable the Info button for better control. This component reuses the styling from Nicole’s work for the Finish Button. 
 
-![Demo](https://gph.is/g/EJ8dGqj)
+![Demo](https://media.giphy.com/media/CQjBczKqLwD348disV/giphy.gif)
 
 ### Button Effect
 Felix worked on button hover, active and after effect. Work on a pseudo button before applying to the real one. Transform is played after hovering, clicking the button. Add on-click listeners to toggle the class of the button and background to play an animation of transforming color. The background color of the page changes after clicking the button.
+
+![Button Effects](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/gifs/felix-button.gif)
+
+![Lightbox](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/felix-lightbox.png)
+
 
 ### Sidebar Functionality
 Brandon worked on creating the custom component pomo-settings to implement the rough design of the sidebar as well as the opening and closing of the sidebar. Had event listeners to open when clicking gear and close when clicking either X or outside of the sidebar. 
