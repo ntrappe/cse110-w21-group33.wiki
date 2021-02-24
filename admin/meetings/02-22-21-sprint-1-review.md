@@ -41,7 +41,7 @@ Nicole created a custom Timer component with shadow DOM elements for timer mode,
 ![Timer Button](https://media.giphy.com/media/9yX4Uc9U0l2zQSinPF/giphy.gif)
 
 ### Pomo Progress
-Nicole created a design--4 squares--to represent the current number of pomodoros completed to help the user know when a long break is coming up. The Control calls a function and pass in the number of breaks taken so this component can display the appropriate number of green squares.
+Nicole created a design--4 squares--to represent the current number of pomodoros completed to help the user know when a long break is coming up. The Control calls a function and pass in the number of breaks taken so this component can display the appropriate number of green squares. Steven set up Central Control to determine when to call this method and what to pass in.
 
 ![Progress](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/videos/timer_2.mov)
 
