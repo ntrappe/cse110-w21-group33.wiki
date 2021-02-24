@@ -57,6 +57,11 @@ Vy created elements for displaying the session statistics. Added a function that
 
 ![Finish Button](https://media3.giphy.com/media/bha2JzRVMRr8Aq57A4/giphy.gif)
 
+### Info Page
+Vy created a component to display the information page. The component includes a button ‘Info’ to open a light box containing information. The modal window has a button to close the lightbox but you can also click outside of the lightbox to close it. The component also has functions to enable and disable the Info button for better control. This component reuses the styling from Nicole’s work for the Finish Button. 
+
+![Demo](https://gph.is/g/EJ8dGqj)
+
 ### Button Effect
 Felix worked on button hover, active and after effect. Work on a pseudo button before applying to the real one. Transform is played after hovering, clicking the button. Add on-click listeners to toggle the class of the button and background to play an animation of transforming color. The background color of the page changes after clicking the button.
 
@@ -69,8 +74,14 @@ Brandon worked on creating the custom component pomo-settings to implement the r
 ### Toggle Switch
 Richard worked on the toggle switch custom component creating the HTML elements for the toggle button, creating a rough styling outline with css inside the shadow dom for the button in order to change its appearance later on and including the transition of the toggle button. Also used event listeners, specifically on click to check when the toggle is clicked and when it is clicked, it will change the style of the webpage and text displayed to the correct mode.
 
+![Toggle Switch](https://media.giphy.com/media/4LeBSPqzygNFOKo29e/giphy.gif)
+
 ### Local Storage
 Richard is currently looking more into how to clear local storage at a certain time each day. Roadblock was the toggle switch took more time than expected and didn’t have time to fully test clearing local storage. Current idea on how to implement the clearing of local storage would be to save the year, month, and date of the first time the page opens or when we clear the local storage. This would be achieved by creating a new date then calling .getFullYear(), .getMonth()+1, and .getDate(). We would then compare the current date and see if either year, month, or date is greater than the current saved date. When it’s greater than the current saved date, we will then check if the current hour is greater than 4 (4am). And if so, then the local storage for pomodoro count will be cleared back to 0 and the current year, month, and date will replace the old date in local storage as well.
+
+![Storage](https://media.giphy.com/media/9q7EhkTC31haxl2Uij/giphy.gif)
+
+![Storage More](https://media.giphy.com/media/fi3mWGT0AZF6nOX7mQ/giphy.gif)
 
 **DISCLAIMER:** *This GIF was run by checking if the current second > 1 rather than checking if Year,Month,Date > prev_Year,Month,Date then checking if current hour > 4. Additionally this GIF shows it clearing test_item_to_clear when current second > 1 rather than clearing the Pomodoro_Count. And through the gif you can see that the prev_year was replaced with the new one and the test_item_to_clear count was reset to 0.*
 
