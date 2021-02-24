@@ -37,11 +37,12 @@ Richard worked on the javascript exploratory code for the timer mode, which incl
 ### Timer Text & Button 
 Nicole created a custom Timer component with shadow DOM elements for timer mode, text, and button. The button is a ‘toggle’ meaning that it uses an on-click listener to switch between ‘Start’ and ‘Reset’. Timer listens to on-click button events to call respective start and reset functions as well as hitting 0:00 to call a finish function; all these functions either decrement or reset the timer. Decrementing currently uses setInterval which works fine when set to 1 second (rather than milliseconds which gets buggy). Created events to signal a timer start, reset, finish, or tick for Central Control. CSS styling (for Dark Mode) was added to all timer elements. Also set up functions for Central Control to call to set time on clock and the mode.
 
+![Timer Button](https://media.giphy.com/media/9yX4Uc9U0l2zQSinPF/giphy.gif)
+
 ### Pomo Progress
 Nicole created a design--4 squares--to represent the current number of pomodoros completed to help the user know when a long break is coming up. The Control calls a function and pass in the number of breaks taken so this component can display the appropriate number of green squares.
 
- ![Progress](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/videos/timer_2.mov)
-
+![Progress](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/videos/timer_2.mov)
 
 ### Browser Tab
 Nicole did exploratory programming to see if the browser tab could update to sync with the timer. She was able to get the tab text to match the timer text but not for the icon to also change. Steven is currently working on having Central Control handle the updating of the tab and its display for a calm (e.g. 2m) vs normal (e.g. 1:40) version.
@@ -51,8 +52,9 @@ Michael created a custom finish button component with shadow DOM elements for th
 
 Vy created elements for displaying the session statistics. Added a function that accepts session statistics from the central control and renders it onto the lightbox. Tested and created documentation for the component.
 
- ![Lightbox Code](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/Vy-lightbox-code.png)
+![Lightbox Code](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/Vy-lightbox-code.png)
 
+![Finish Button](https://media3.giphy.com/media/bha2JzRVMRr8Aq57A4/giphy.gif)
 
 ### Button Effect
 Felix worked on button hover, active and after effect. Work on a pseudo button before applying to the real one. Transform is played after hovering, clicking the button. Add on-click listeners to toggle the class of the button and background to play an animation of transforming color. The background color of the page changes after clicking the button.
