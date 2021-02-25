@@ -25,9 +25,6 @@
 	- Sets button to 'Reset' when user clicks on 'Start'
  - `setStartButton()`
 	- Sets button to 'Start' when user clicks on 'Reset' AND when timer hits 0:00
- - `display()`
-	- Displays current time on screen
-	- Dispatched when timer is reset or ticking
 - `setCalm(calm: boolean)`
 	 - Determines if the seconds should be included in the tab
  
