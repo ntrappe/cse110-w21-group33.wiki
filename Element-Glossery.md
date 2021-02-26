@@ -18,6 +18,8 @@
 - `timerButton`: toggle button for 'Start' or 'Reset' for the timer
   - **id**: `button`
 
+---
+
 ### `<pomo-tab>`
 - `title`: text for tab (via title element)
   - **id**: `tab`
