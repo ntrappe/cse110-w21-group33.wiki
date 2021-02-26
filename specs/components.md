@@ -69,35 +69,34 @@
 	
 ## `<Info/>`
 
-### Contents
+### Component Content
 
  - Informational Display
 
-### Methods / Inputs
+### Public Functions
 
  - `enableInfo()`
 	 - Allows info to be opened (used when timer is stopped)
  - `disableInfo()`
 	 - Prevents info from being opened (used when timer is running)
 
-## `<Finish/>`
+## `<Statistics/>`
 
-### Contents
+### Component Content
 
  - Modal Display
- - Statistics for the current day
+ - Statistic History
 
-### Methods / Inputs
+### Public Functions
 
-- `showModal(pomodoroCount: number: shortCount: number, longCount: number, productiveTime: number, interruptedCount: number)`
+- `showModal(workCount: number: shortBreakCount: number, longBreakCount: number)`
 	- Display modal with given statistics
-	- Productive time is in minutes
-	- Interrupted count only reflects interrupted Pomodoro sessions 
  
- ### Events / Outputs
+### Custom Events
 
 - `modalRequest()`
-	- Causes timer to stop if it's currently in progress
+	- Causes a statistic request from the control
+        - Should be fired when Statistics button is pressed
 
 ## `Control`
 
