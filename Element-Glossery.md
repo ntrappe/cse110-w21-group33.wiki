@@ -5,4 +5,16 @@
   - **id**: `timer-styles`
 - `mode`: text above timer that displays current mode (e.g. 'Work')
   - **id**: `mode`
-  - **class**: `break`, `work`
+  - **class**:`break` for short/long break styling, `work` for work styling
+- `progressTopSection`: container for 4 squares and spaces for pomo progress
+  - **id**: `progress-top-section`
+  - **class**: `progress-top-section`
+- `square`: individual square object (there are 4, each individually referenced by a number)
+  - **id**: `square#` where # represents a number between 1 and 4 (e.g. `square1`)
+  - **class**: `square-on` makes it green, `square-off` makes it dark
+- `timerText`: text for timer (main part of screen)
+  - **id**: `timer-text`
+  - **class**: `time`
+- `timerButton`: toggle button for 'Start' or 'Reset' for the timer
+  - **id**: `button`
+
