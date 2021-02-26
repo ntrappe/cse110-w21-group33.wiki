@@ -100,12 +100,12 @@
 
 ## `Control`
 
-### Contents
+### Component Content
 
  - Counters for pomos completed for long break, pomos completed in total
  - Loads settings from storage and updates settings component accordingly
 
-### Functions
+### Public Functions
 
 - `onLoad() // Whatever method is called when page loads`
 	- `Timer.setMode("Pomodoro", 25, 0);`
@@ -128,17 +128,47 @@
 
 ## `Storage`
 
-### Contents
+### Component Content
 
- - Acts as interface for localStorage
+- Acts as interface for localStorage
+- Saves/loads user settings
+- Saves/loads statistics for the day
 
-### Methods / Inputs
+### Public Functions
 
-- TBD
- 
- ### Events / Outputs
-
-- TBD
+- `getDayCount(count: number)`
+	- Load the count based on the current day
+	- Default to 0 if the no previous count
+- `setDayCount(count: number)`
+	- Store the count based on the current day
+- `getCalm(calm: boolean)`
+	- Get the current value for calm
+- `setCalm() -> calm: boolean`
+	- Set the current value for calm
+- `getVolume(volume: number)`
+	- Get the current value for volume
+- `setVolume() -> volume: number`
+	- Set the current value for volume
+- `getSound(sound: string)`
+	- Get the current value for sound
+- `setSound() -> sound: string`
+	- Set the current value for sound
+- `getDark(dark: boolean)`
+	- Get the current value for dark
+- `setDark() -> dark: boolean`
+	- Set the current value for dark
+- `getWork(work: number)`
+	- Get the current value for work length
+- `setWork() -> work: number`
+	- Set the current value for work length
+- `getShortBreak(shortBreak: number)`
+	- Get the current value for short break length
+- `setShortBreak() -> shortBreak: number`
+	- Set the current value for short break length
+- `getLongBreak(longBreak: number)`
+	- Get the current value for long break length
+- `setLongBreak() -> longBreak: number`
+	- Set the current value for long break length
 
 ## `Tab`
 
