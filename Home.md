@@ -9,7 +9,7 @@
 3. Timer Architecture
     - 🚩[Components](https://github.com/ntrappe/cse110-w21-group33/wiki/components)
     - 🚩[Element Glossery](https://github.com/ntrappe/cse110-w21-group33/wiki/Element-Glossery)
-    - [Timer Structure Overview](https://github.com/ntrappe/cse110-w21-group33/wiki/Components-Structure)
+    - [Timer Structure Overview](https://github.com/ntrappe/cse110-w21-group33/wiki/Timer-Structure)
 4. 🚩[Events Guide](https://github.com/ntrappe/cse110-w21-group33/wiki/Custom-Events-Guide)
 5. [Team Contracts](https://github.com/ntrappe/cse110-w21-group33/tree/main/media/pdfs)
 6. [CI-CD-Wiki](https://github.com/ntrappe/cse110-w21-group33/wiki/CI-CD-Wiki)
