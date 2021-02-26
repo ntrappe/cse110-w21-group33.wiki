@@ -16,7 +16,8 @@
   - we will not accept PRs when they haven't been tested with Central Control, have 
     function headers, messy code, don't abide by standards
   - go over how to see feedback
-  - reminder on setting the labels (e.g. `PR: To be Reviewed` and tying it to the **Backlog** 
+  - reminder on setting the labels (e.g. `PR: To be Reviewed` and tying it to the **Backlog**
+  - give stats on current Dark Mode PR
 - Architecture planning
   - for reused components like buttons especially, think about creating a separate component
 - What we need to improve on:
@@ -38,6 +39,7 @@
     - ERRORS: create a style of notification for (a) when user is clicking a control during a break (disabled) telling them why it's disabled
       - show UI ex
       - think about where else to add this (on back button?)
+  - Decide on what stats we like, cool graphs to use (e.g. donut graph for overall time spent on pomos vs break types), etc.
   - Adding Icons to Sidebar & Info
   - Add lightbox effect to sidebar
   - Testing:
