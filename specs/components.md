@@ -1,34 +1,28 @@
 # Pomodoro Timer Web Component Structure
 
-`Methods / Inputs` should be implemented by using functions in the component.
+`Public Functions` should be implemented by using functions in the component.
 
-`Events / Outputs` should be implemented by adding a custom event, and dispatching it when the specified item occurs.
+`Custom Events` should be implemented by adding a custom event, and dispatching it when the specified item occurs.
 
 ## `<Timer/>`
 
-### Contents
+### Component Content
 
- - Mode
+ - Current Mode
  - Time Indicator
  - Start/Reset Button
 
-### Methods / Inputs
+### Public Functions
 
- - `setTimer(min: number, mode: string)`
+- `setTimer(min: number, mode: string)`
 	 - Set the timer length and mode
 	 - Should have no effect when timer is currently running
- - `setProgress(progress: number)`
+- `setProgress(progress: number)`
 	 - Set the number of progress dots, between 0 and 4
- - `stopTimer()`
-	 - Stops the timer if it's running while the Finish button is pressed
- - `setResetButton()`
-	- Sets button to 'Reset' when user clicks on 'Start'
- - `setStartButton()`
-	- Sets button to 'Start' when user clicks on 'Reset' AND when timer hits 0:00
 - `setCalm(calm: boolean)`
 	 - Determines if the seconds should be included in the tab
  
- ### Events / Outputs
+ ### Custom Events
 
 - `timerStart()`
 	- Dispatched when timer begins
