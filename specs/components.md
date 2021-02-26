@@ -34,32 +34,38 @@
 	- Routinely called under setInterval to decrement timer
 	- Returns the number of seconds remaining
 
-
-
 ## `<Settings/>`
 
-### Contents
+### Component Content
 
  - Sliding Display
- - Various Settings
+ - Input Fields for Various Settings
 
-### Methods / Inputs
+### Public Functions
 
- - `enableSettings()`
-	 - Allows settings to be opened (used when timer is stopped)
- - `disableSettings()`
-	 - Prevents settings from being opened (used when timer is running)
- 
- ### Events / Outputs
+- `enableSettings()`
+	 - Allows all settings to be modified (used when timer is stopped)
+- `disableSettings()`
+	 - Prevents timer-related settings from being modified (used when timer is running)
+- `loadSettings(calm: boolean, volume: number, sound: string, dark: boolean, work: number, shortBreak: number, longBreak: number)`
+	 - Set all the current input values
 
-- `calmSet()`
-	- Dispatched when calm setting is changed
-- `volumeSet()`
-	- Dispatched when volume level is changed
-- `soundSet()`
-	- Dispatched when sound selection is changed
-- `muteSet()`
-	- Dispatched when mute setting is changed
+ ### Custom Events
+
+- `calmSet() -> calm: boolean`
+	- Dispatched when calm setting is changed (true/false)
+- `volumeSet() -> volume: number`
+	- Dispatched when volume level is changed (0 to 100)
+- `soundSet() -> sound: string`
+	- Dispatched when sound selection is changed (sound name)
+- `darkSet() -> dark: boolean`
+        - Dispatched when dark mode is changed (true/false)
+- `workSet() -> work: number`
+	- Dispatched when work mode length is changed (1 to 59)
+- `shortBreakSet() -> shortBreak: number`
+	- Dispatched when short break mode length is changed (1 to 59)
+- `longBreakSet() -> longBreak: number`
+	- Dispatched when long break mode length is changed (1 to 59)
 	
 ## `<Info/>`
 
