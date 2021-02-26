@@ -172,35 +172,30 @@
 
 ## `Tab`
 
-### Contents
+### Component Content
 
- - Displays information about the mode and the time remaining
+- Displays information about the mode and the time remaining
 
-### Methods / Inputs
+### Public Functions
 
 - `setCalm(calm: boolean)`
 	 - Determines if the seconds should be included in the tab
- 
- ### Events / Outputs
-
-- TBD
+- `setTab(sec: number, mode: string)`
+	 - Sets the tab display using the time remaining and current mode
+- `defaultTab()`
+	 - Resets browser tab title to the default "Pomodoro Timer"
 
 ## `Sound`
 
-### Contents
+### Component Content
 
  - Plays sounds when a time session is complete
 
-### Methods / Inputs
+### Public Functions
 
-- `enableSound(enabled: boolean)`
-	 - Determines if the sound should be played
 - `playSound()`
-	 - The sound should be played if sound is currently enabled
+	 - Play the current sound at the current volume
+- `setVolume(volume: number)`
+	 - Set the volume of the audio component
 - `setSound(sound: string)`
 	 - Set the location of the sound to be played
-
- 
- ### Events / Outputs
-
-- None
