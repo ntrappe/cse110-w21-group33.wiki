@@ -1,4 +1,4 @@
-# Components Structure Overview
+# Timer Structure Overview
 
 ### <pomo-timer>
 - **shadow**
