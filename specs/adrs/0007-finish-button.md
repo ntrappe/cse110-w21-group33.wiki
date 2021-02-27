@@ -1,5 +1,5 @@
 # Finish Button
-* Status: Accepted
+* Status: Superceded by [ADR-0016](https://github.com/ntrappe/cse110-w21-group33/wiki/0016-statistics)
 * Deciders: Michael Donaldson, Richard Duong, Brandon Liu, Bryant Shao, Steven Steiner, Nicole Trappe, Vy Truong, Felix Zhang, Lulu Zhu
 * Date: 2021-02-04
 
