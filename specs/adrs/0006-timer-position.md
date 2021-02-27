@@ -9,7 +9,7 @@ The timer clock is the most important component in our Pomodoro app. It is also 
 
 ## Considered Options
 
-* Option 1: center of the page
+* Center of the page
 
 ## Decision Outcome
 
