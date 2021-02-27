@@ -1,6 +1,6 @@
-# [short title of solved problem and solution]
+# Timer Position
 
-* Status: decided
+* Status: Accepted
 * Date: 2021-02-01
 
 ## Context and Problem Statement
@@ -20,9 +20,3 @@ Chosen option: "center of the page", because it emphasizes the importance of Pom
 * Having the largest component in the center offers the flexibility for other components' positions.
 * Making the timer the largest, most central component of the website emphasizes the philosophy of Pomodoro technique.
 * It makes styling for the page easier.
-
-
-## Links
-
-* [ADR-0003] (0003-UI-Design-Settings.md) <!-- example: Refined by [ADR-0005](0005-example.md) -->
-
