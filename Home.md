@@ -43,6 +43,16 @@
     - [0007-finish-button.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0007-finish-button)
     - [0008-feature-disabling.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0008-feature-disabling)
     - [0009-browser-tab-features.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0009-browser-tab-features)
+    - [0010-setting-features.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0010-setting-features)
+    - [0011-dark-mode.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0011-dark-mode)
+    - [0012-calm-mode.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0012-calm-mode)
+    - [0013-timer-light-up.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0013-timer-light-up)
+    - [0014-timer-mode-display.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0014-timer-mode-display)
+    - [0015-local-storage.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0015-local-storage)
+    - [0016-statistics.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0016-statistics)
+    - [0017-browser-tab-design.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0017-browser-tab-design)
+    - [0018-break-progress.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0018-break-progress)
+    - [0019-settings-icon.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0019-settings-icon)
 
 10. UIs <br/>
     - [Interface Designs](https://github.com/ntrappe/cse110-w21-group33/wiki/interface-designs)
