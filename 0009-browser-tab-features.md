@@ -1,6 +1,6 @@
 # Browser Tab Features
 
-* Status: Accepted
+* Status: Superceded by [ADR-0017](https://github.com/ntrappe/cse110-w21-group33/wiki/0017-browser-tab)
 * Date: 2021-02-17
 
 ## Context and Problem Statement
