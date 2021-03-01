@@ -7,7 +7,8 @@
 - `cypress_start` - open Cypress UI
 
 ### Part 1: Setup
-- Check that you have npm installed `npm -v`, if not install it: https://www.npmjs.com/get-npm
+- Check that you have npm installed `npm -v`
+  - If not, install it: https://www.npmjs.com/get-npm
 - Pull from `main` and check that you see a folder called **testing** with 2 sub-folders: **jest** and **cypress**
 - You should see a number of tests already in the **cypress** folder: `test-pomo-finish.js`, `test-pomo-info.js`, `test-pomo-settings.js`, `test-pomo-timer.js`
 - If you are working on **finish**, **info**, **settings**, or **timer**, add your tests to those above files
@@ -71,11 +72,16 @@ describe('Find Elements', { includeShadowDom: true }, () => {
 
 ### Part 3: Running Cypress Tests
 #### Locally
-- `npm i` => if error that cannot find command, either `npm` not installed (check with `npm -v`) or you're missing `.json` files
+- `npm i`
+  - If error that cannot find command, check:
+    - `npm -v` => make sure `npm` is installed 
+    - make sure you have all the `.json` files that `main` does
 - Open VSCode in `source` folder
-- Open LiveServer with the `index.html` file (should live in `source` folder) => if you don't have LiveServer, install the extension: https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer
-- `npm run cypress_start` should launch cypress
-- navigate to your test (e.g. `test-pomo-timer.js` and click it to run)
+- Open LiveServer with the `index.html` file
+  - If you don't have LiveServer, install the extension: https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer
+- `npm run cypress_start`
+  - Cypress application should launch 
+- Navigate to your test (e.g. `test-pomo-timer.js` and click it to run)
 
 #### Github
   
