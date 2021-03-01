@@ -39,3 +39,32 @@ describe('Find Elements', { includeShadowDom: true }, () => {
         cy.get('.class-name');
     });
 });
+```
+- Test text/labels
+  - Check text/labels by content
+    ```javascript
+    it('Mode should be \'Work\'', () => {
+      cy.get('#mode').then(($el) => {
+        expect($el).to.contain('WORK');
+      });
+    });
+    ```
+  - Check text/labels by class changes
+    ```javascript
+    it('Mode should be \'Work\'', () => {
+      cy.get('#mode').then(($el) => {
+        expect($el).to.have.attr('class', 'work');
+      });
+    });
+    ```
+- Test buttons
+  - Test with the `click()` function
+    ```javascript
+    it('Button toggles when Start clicked', () => {
+      cy.get('#button').click();
+      cy.get('#button').then(($el) => {
+        expect($el).to.have.attr('class', 'reset');
+      });
+    });
+    ```
+  
