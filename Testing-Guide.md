@@ -72,16 +72,14 @@ describe('Find Elements', { includeShadowDom: true }, () => {
 
 ### Part 3: Running Cypress Tests
 #### Locally
+- Open VSCode in **source** folder
+- Launch LiveServer with `index.html` file
 - `npm i`
-  - If error that cannot find command, check:
-    - `npm -v` => make sure `npm` is installed 
-    - make sure you have all the `.json` files that `main` does
-- Open VSCode in `source` folder
-- Open LiveServer with the `index.html` file
-  - If you don't have LiveServer, install the extension: https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer
 - `npm run cypress_start`
-  - Cypress application should launch 
-- Navigate to your test (e.g. `test-pomo-timer.js` and click it to run)
+- **Potential Errors**:
+  - If your terminal cannot find `npm`, check that you have it installed with `npm -v`
+  - If your terminal cannot find `cypress_start`, check that you have all the `.json` files
+  - If Cypress isn't showing the HTML timer but folders, re-open VSCode in the **source** folder (you have the wrong root)
 
 #### Github
   
