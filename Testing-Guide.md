@@ -82,4 +82,26 @@ describe('Find Elements', { includeShadowDom: true }, () => {
   - If Cypress isn't showing the HTML timer but folders, re-open VSCode in the **source** folder (you have the wrong root)
 
 #### Github
-  
+- `git push origin [branch-name]`
+- Open **[Actions](https://github.com/ntrappe/cse110-w21-group33/actions)**
+- Two things should be running: **'Lint Code Base'** and **'Test Code Base'**
+- Once workflow is done, open up its **'Test Code Base'** run
+- Click **'Test Code Base Run'** (has a green check mark or red 'x')
+- Click **'Run Jest and Cypress'**
+- Scroll down and for your test you should see something like:
+```vim
+Running:  test-pomo-info.js                                                               (2 of 4)
+
+  Open Page
+    ✓ Opens index.html (158ms)
+
+  Find Info Elements
+    ✓ Get element ('Info')
+
+  Check Initial State of Elements
+    ✓ Check that element says Info
+
+  3 passing (221ms)
+
+  (Results)
+```
