@@ -67,4 +67,15 @@ describe('Find Elements', { includeShadowDom: true }, () => {
       });
     });
     ```
+- Test UI changes for color: TBD
+
+### Part 3: Running Cypress Tests
+#### Locally
+- `npm i` => if error that cannot find command, either `npm` not installed (check with `npm -v`) or you're missing `.json` files
+- Open VSCode in `source` folder
+- Open LiveServer with the `index.html` file (should live in `source` folder) => if you don't have LiveServer, install the extension: https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer
+- `npm run cypress_start` should launch cypress
+- navigate to your test (e.g. `test-pomo-timer.js` and click it to run)
+
+#### Github
   
