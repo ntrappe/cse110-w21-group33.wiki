@@ -22,6 +22,8 @@ describe("Open Page", () => {
 });
 ``` 
 - Find elements of that component (*already included in above files*)
+  - **Note**: make sure to include `{ includeShadowDom: true }` whenever working with DOM 
+  - **Note**: do not use `find`, use `get`
 ```javascript
 describe('Find Elements', { includeShadowDom: true }, () => {
     // Find element by TYPE (e.g. 'p')
