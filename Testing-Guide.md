@@ -89,7 +89,7 @@ describe('Find Elements', { includeShadowDom: true }, () => {
 - Click **'Test Code Base Run'** (has a green check mark or red 'x')
 - Click **'Run Jest and Cypress'**
 - Scroll down and for your test you should see something like:
-```vim
+```js
 Running:  test-pomo-info.js                                                               (2 of 4)
 
   Open Page
