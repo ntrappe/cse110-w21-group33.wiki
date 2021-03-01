@@ -21,3 +21,19 @@ describe("Open Page", () => {
     });
 });
 ``` 
+- Find elements of that component (*already included in above files*)
+```javascript
+describe('Find Elements', { includeShadowDom: true }, () => {
+    // Find element by TYPE (e.g. 'p')
+    it('Get element X', () => {
+        cy.get('p');
+    });
+    // Find element by ID
+    it('Get element X', () => {
+        cy.get('#id-name');
+    });
+    // Find element by CLASS
+    it('Get element X', () => {
+        cy.get('.class-name');
+    });
+});
