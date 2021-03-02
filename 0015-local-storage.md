@@ -1,6 +1,7 @@
 # Local storage
 
 * Status: Accepted
+* Date: 2021-02-03
 
 ## Context and Problem Statement
 
