@@ -57,6 +57,7 @@
     - [0017-browser-tab-design.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0017-browser-tab-design)
     - [0018-break-progress.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0018-break-progress)
     - [0019-settings-icon.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0019-settings-icon)
+    - [0020-web-components.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0020-web-components)
 
 10. UIs <br/>
     - [Interface Designs](https://github.com/ntrappe/cse110-w21-group33/wiki/interface-designs)
