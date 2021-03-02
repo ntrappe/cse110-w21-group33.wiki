@@ -1,6 +1,7 @@
 # Setting Features
 
 * Status: Accepted
+* Date: 2021-02-05
 
 ## Context and Problem Statement
 
