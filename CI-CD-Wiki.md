@@ -35,8 +35,8 @@
     - Scans through Javascript files, automatically generating clean documentation for commented functions and classes that is easily accessible and understandable by the team
     - **STATUS**: Done
 
-## [Demo Video](https://github.com/ntrappe/cse110-w21-group33/blob/main/specs/ci_cd_docs/PipelineDemo.mp4)  
-![CI/CD Diagram](https://github.com/ntrappe/cse110-w21-group33/blob/main/specs/ci_cd_docs/CI-CD%20Phase%201%20Diagram.png)
+## [Demo Video](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/videos/PipelineDemo.mp4)  
+![CI/CD Diagram](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/CI-CD%20Phase%201%20Diagram.png)
 
 ## GitHub Pipeline Walkthrough
 1. Features are divided into issues in the Issue Tab of the Github. Each Issue has a specified title, description, images (if necessary), and label for the importance (e.g. "Important Feature"). Each Issue is assigned to a team pair and labeled with a story point count (e.g. Story Point 3 for moderately difficult to implement).
