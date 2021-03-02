@@ -5,6 +5,7 @@
 - `jest_coverage` - display Jest coverage
 - `cypress_test` - run Cypress tests
 - `cypress_start` - open Cypress UI
+- `npm i` - install dependencies
 
 ### Part 1: Setup
 - Check that you have npm installed `npm -v`
