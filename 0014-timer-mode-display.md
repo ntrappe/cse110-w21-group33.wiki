@@ -1,6 +1,7 @@
 # Timer mode display
 
 * Status: Accepted
+* Date: 2021-02-21
 
 ## Context and Problem Statement
 
