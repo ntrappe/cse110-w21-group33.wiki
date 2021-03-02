@@ -1,5 +1,7 @@
 # Statistics
+
 * Status: Accepted
+* Date: 2021-02-25
 
 ## Context and Problem Statement
 
