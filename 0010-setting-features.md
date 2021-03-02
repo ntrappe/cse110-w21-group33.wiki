@@ -4,7 +4,7 @@
 
 ## Context and Problem Statement
 
-What information should we display in the browser tab? What would be the best way to display that information?
+Customization, though is not always the best choice, can offer a lot of value to the user to meet the user's preferences and differentiate our website from other Pomodoro websites. What would be the best features to include in the settings feature?
 
 ## Considered Options
 
