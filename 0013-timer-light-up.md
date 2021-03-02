@@ -1,6 +1,7 @@
 # Timer light up
 
 * Status: Rejected
+* Date: 2021-02-21
 
 ## Context and Problem Statement
 
