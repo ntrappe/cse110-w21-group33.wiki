@@ -1,6 +1,7 @@
 # Settings icon
 
 * Status: Accepted
+* Date: 2021-02-23
 
 ## Context and Problem Statement
 
