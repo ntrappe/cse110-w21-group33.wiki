@@ -9,7 +9,7 @@
 ### Part 1: Setup
 - Check that you have npm installed `npm -v`
   - If not, install it: https://www.npmjs.com/get-npm
-- Pull from `main` and check that you see a folder called **testing** with 2 sub-folders: **jest** and **cypress**
+- Pull from `main` and check that you see a folder called **`testing`** with 2 sub-folders: **`jest`** and **`cypress`**
 - You should see a number of tests already in the **cypress** folder: `test-pomo-finish.js`, `test-pomo-info.js`, `test-pomo-settings.js`, `test-pomo-timer.js`
 - If you are working on **finish**, **info**, **settings**, or **timer**, add your tests to those above files
 
@@ -84,10 +84,10 @@ describe('Find Elements', { includeShadowDom: true }, () => {
 #### Github
 - `git push origin [branch-name]`
 - Open **[Actions](https://github.com/ntrappe/cse110-w21-group33/actions)**
-- Two things should be running: **'Lint Code Base'** and **'Test Code Base'**
-- Once workflow is done, open up its **'Test Code Base'** run
-- Click **'Test Code Base Run'** (has a green check mark or red 'x')
-- Click **'Run Jest and Cypress'**
+- Two things should be running: **`Lint Code Base`** and **`Test Code Base`**
+- Once workflow is done, open up its **`Test Code Base`** run
+- Click **`Test Code Base Run`** (has a green check mark or red 'x')
+- Click **`Run Jest and Cypress`**
 - Scroll down and for your test you should see something like:
 ```js
 Running:  test-pomo-info.js                                                               (2 of 4)
