@@ -40,7 +40,7 @@
     - [0000-template.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0000-template)
     - [0001-mvpfeatures.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0001-mvpfeatures)
     - [0002-collaboration-practice.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0002-collaboration-practice)
-    - [0003-ui-design-Settings.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0003-UI-Design-Settings)
+    - [0003-ui-design-settings.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0003-UI-Design-Settings)
     - [0004-button-design.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0004-button-design)
     - [0005-background-change.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0005-background-change)
     - [0006-timer-position.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0006-timer-position)
