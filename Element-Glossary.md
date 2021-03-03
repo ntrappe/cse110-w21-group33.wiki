@@ -1,4 +1,4 @@
-## Element Glossery
+## Element Glossary
 
 ### `<pomo-timer>`
 - `link`: sets the styling for the component via an external CSS file
