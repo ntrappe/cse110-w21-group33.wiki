@@ -8,7 +8,7 @@
 2. [Roadmap](https://github.com/ntrappe/cse110-w21-group33/wiki/roadmap)
 3. Timer Architecture
     - 🚩[Components](https://github.com/ntrappe/cse110-w21-group33/wiki/components)
-    - 🚩[Element Glossary](https://github.com/ntrappe/cse110-w21-group33/wiki/Element-Glossery)
+    - 🚩[Element Glossary](https://github.com/ntrappe/cse110-w21-group33/wiki/Element-Glossary)
     - [Timer Structure Overview](https://github.com/ntrappe/cse110-w21-group33/wiki/Timer-Structure)
 4. Guides
     - 🚩[Events Guide](https://github.com/ntrappe/cse110-w21-group33/wiki/Custom-Events-Guide)
