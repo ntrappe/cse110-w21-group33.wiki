@@ -1,10 +1,10 @@
 ## Cypress & Jest Tests
 
 ### Quick Commands
-- `jest_test` - run Jest tests
-- `jest_coverage` - display Jest coverage
-- `cypress_test` - run Cypress tests
-- `cypress_start` - open Cypress UI
+- `npm run jest_test` - run Jest tests
+- `npm run jest_coverage` - display Jest coverage
+- `npm run cypress_test` - run Cypress tests
+- `npm run cypress_start` - open Cypress UI
 - `npm i` - install dependencies
 
 ---
