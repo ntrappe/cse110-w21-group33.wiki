@@ -75,6 +75,28 @@ describe('Find Elements', { includeShadowDom: true }, () => {
     ```
 - Test UI changes for color: TBD
 
+### Part 2B: Calling Functions in Cypress
+- In your main JS file, like `storage.js`, add the `export` label to the functions you want to test
+```js
+// storage.js
+let my_num = 0;
+
+export function setNum(num) {
+    my_num = num;
+}
+export function getNum() {
+    return my_num;
+}
+export function helloWorld(hi) {
+    return hi + " " + "World";
+}
+```
+- In the tester file, like `test-storage.js`, first import the functions you'll call
+```js
+import { setNum, getNum, helloWorld } from '../../source/storage'
+```
+- If you want to call a function use `cy.wrap(subject, options)` and `.invoke(functionName)` / `.invoke(functionName, args...)`
+
 ---
 
 ### Part 3: Running Cypress Tests
