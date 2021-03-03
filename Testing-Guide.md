@@ -92,11 +92,10 @@ export function helloWorld(hi) {
 }
 ```
 - In the tester file, like `test-storage.js`, first import the functions you'll call
+- Then, to call a function, pass in params, or test return values use `cy.wrap(subject, options)` and `.invoke(functionName)` / `.invoke(functionName, args...)`
 ```js
 import { setNum, getNum, helloWorld } from '../../source/storage'
-```
-- If you want to call a function, pass in params, or test return values use `cy.wrap(subject, options)` and `.invoke(functionName)` / `.invoke(functionName, args...)`
-```
+
 // pass in string to helloWorld and return values
 cy
   .wrap({ hw: helloWorld })
