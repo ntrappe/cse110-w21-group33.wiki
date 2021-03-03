@@ -4,7 +4,7 @@
 - `link`: sets the styling for the component via an external CSS file
   - **id**: `timer-styles`
 - `mode`: text above timer that displays current mode (e.g. 'Work')
-  - **id**: `mode`
+  - **id**: `timer-mode`
   - **class**:`break` for short/long break styling, `work` for work styling
 - `progressTopSection`: container for 4 squares and spaces for pomo progress
   - **id**: `progress-top-section`
@@ -16,7 +16,7 @@
   - **id**: `timer-text`
   - **class**: `time`
 - `timerButton`: toggle button for 'Start' or 'Reset' for the timer
-  - **id**: `button`
+  - **id**: `timer-button`
 
 ---
 
