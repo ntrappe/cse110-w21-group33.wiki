@@ -95,7 +95,21 @@ export function helloWorld(hi) {
 ```js
 import { setNum, getNum, helloWorld } from '../../source/storage'
 ```
-- If you want to call a function use `cy.wrap(subject, options)` and `.invoke(functionName)` / `.invoke(functionName, args...)`
+- If you want to call a function, pass in params, or test return values use `cy.wrap(subject, options)` and `.invoke(functionName)` / `.invoke(functionName, args...)`
+```
+// pass in string to helloWorld and return values
+cy
+  .wrap({ hw: helloWorld })
+  .invoke('hw', 'Hello')
+    .should('be.eq', 'Hello World')  // match
+// use a setter function then check the getter function
+cy
+  .wrap({ sn: setNum })
+  .invoke('sn', 10)
+  .wrap({ gn: getNum })
+  .invoke('gn')
+    .should('be.eq', 10)
+```
 
 ---
 
