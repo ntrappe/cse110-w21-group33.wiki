@@ -98,16 +98,16 @@ import { setNum, getNum, helloWorld } from '../../source/storage'
 
 // pass in string to helloWorld and return values
 cy
-  .wrap({ hw: helloWorld })
-  .invoke('hw', 'Hello')
-    .should('be.eq', 'Hello World')  // match
+    .wrap({ hw: helloWorld })
+    .invoke('hw', 'Hello')
+        .should('be.eq', 'Hello World')  // match
 // use a setter function then check the getter function
 cy
-  .wrap({ sn: setNum })
-  .invoke('sn', 10)
-  .wrap({ gn: getNum })
-  .invoke('gn')
-    .should('be.eq', 10)
+    .wrap({ sn: setNum })
+    .invoke('sn', 10)
+    .wrap({ gn: getNum })
+    .invoke('gn')
+        .should('be.eq', 10)
 ```
 
 ---
