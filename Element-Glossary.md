@@ -1,4 +1,5 @@
 ## Element Glossary
+#### Make sure all IDs are unique.
 
 ### `<pomo-timer>`
 - `link`: sets the styling for the component via an external CSS file
