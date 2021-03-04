@@ -153,8 +153,8 @@ it('Button toggles when Start clicked', () => {
 
 ---
 
-### Part 3: Running Cypress Tests
-#### Locally
+## Part 3: Running Cypress Tests
+### Locally
 - Open VSCode in **source** folder
 - Launch LiveServer with `index.html` file
 - `npm i`
@@ -164,7 +164,7 @@ it('Button toggles when Start clicked', () => {
   - If your terminal cannot find `cypress_start`, check that you have all the `.json` files
   - If Cypress isn't showing the HTML timer but folders, re-open VSCode in the **source** folder (you have the wrong root)
 
-#### Github
+### Github
 - `git push origin [branch-name]`
 - Open **[Actions](https://github.com/ntrappe/cse110-w21-group33/actions)**
 - Two things should be running: **`Lint Code Base`** and **`Test Code Base`**
