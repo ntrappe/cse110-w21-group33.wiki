@@ -1,6 +1,6 @@
-## Cypress & Jest Tests
+# Cypress & Jest Tests
 
-### Quick Commands
+## Quick Commands
 - `npm run jest_test` - run Jest tests
 - `npm run jest_coverage` - display Jest coverage
 - `npm run cypress_test` - run Cypress tests
@@ -9,7 +9,7 @@
 
 ---
 
-### Part 1: Setup
+## Part 1: Setup
 - Check that you have npm installed `npm -v`
   - If not, install it: https://www.npmjs.com/get-npm
 - Pull from `main` and check that you see a folder called **`testing`** with 2 sub-folders: **`jest`** and **`cypress`**
@@ -18,8 +18,9 @@
 
 ---
 
-### Part 2: Writing Cypress Tests
-- Open the page (*already included in above files*)
+## Part 2: Writing Cypress Tests
+### Opening the Page
+Make sure that Cypress finds the correct `index.html` path and can visit the site hosted by LiveServer.
 ```javascript
 describe("Open Page", () => {
     it("Opens index.html", () => {
@@ -27,88 +28,128 @@ describe("Open Page", () => {
     });
 });
 ``` 
-- Find elements of that component (*already included in above files*)
-  - **Note**: make sure to include `{ includeShadowDom: true }` whenever working with DOM 
-  - **Note**: do not use `find`, use `get`
-```javascript
+### Referencing Components & Elements
+Finding a component that is a shadow DOM (like `pomo-timer`):
+```js
+describe('Find Timer Element with JS', () => {
+  it('Get element (\'Timer\')', () => {
+      cy.window().then((win) => {
+          expect(win.pomoTimer).to.exist;
+      });
+  });
+});
+```
+
+Finding an element by type (e.g. 'p' is paragraph class):
+  - **Note**: if this element belongs to a shadow DOM, make sure to include `{includeShadowDom: true}`
+```js
 describe('Find Elements', { includeShadowDom: true }, () => {
-    // Find element by TYPE (e.g. 'p')
     it('Get element X', () => {
         cy.get('p');
     });
-    // Find element by ID
+});
+```
+
+Finding an element by ID (use a *unique* ID like `timer-button` not `button`):
+  - **Note**: if this element belongs to a shadow DOM, make sure to include `{includeShadowDom: true}`
+```js
+describe('Find Elements', { includeShadowDom: true }, () => {
     it('Get element X', () => {
         cy.get('#id-name');
     });
-    // Find element by CLASS
+});
+```
+
+Finding an element by class:
+  - **Note**: if this element belongs to a shadow DOM, make sure to include `{includeShadowDom: true}`
+```js
+describe('Find Elements', { includeShadowDom: true }, () => {
     it('Get element X', () => {
         cy.get('.class-name');
     });
 });
 ```
-- Test text/labels
-  - Check text/labels by content
-    ```javascript
-    it('Mode should be \'Work\'', () => {
-      cy.get('#mode').then(($el) => {
-        expect($el).to.contain('WORK');
-      });
-    });
-    ```
-  - Check text/labels by class changes
-    ```javascript
-    it('Mode should be \'Work\'', () => {
-      cy.get('#mode').then(($el) => {
-        expect($el).to.have.attr('class', 'work');
-      });
-    });
-    ```
-- Test buttons
-  - Test with the `click()` function
-    ```javascript
-    it('Button toggles when Start clicked', () => {
-      cy.get('#button').click();
-      cy.get('#button').then(($el) => {
-        expect($el).to.have.attr('class', 'reset');
-      });
-    });
-    ```
-- Test UI changes for color: TBD
 
-### Part 2B: Calling Functions in Cypress
-- In your main JS file, like `storage.js`, add the `export` label to the functions you want to test
+### Calling Functions
+If working with a shadow DOM component, use `cy.window` and `win.component.function()`:
+  - **Note**: if this element belongs to a shadow DOM, make sure to include `{includeShadowDom: true}`
+
+```js
+// function setTimer(min, mode) {}
+it('Call setTimer() to set work mode', () => {
+  cy.window().then((win) => {
+      win.pomoTimer.setTimer(12, 'work');
+  });
+});
+```
+
+If NOT working with shadow DOMs (e.g. `storage.js`), use `export` in the component JS file and `import` in the Cypress test file:
 ```js
 // storage.js
-let my_num = 0;
-
-export function setNum(num) {
-    my_num = num;
-}
-export function getNum() {
-    return my_num;
-}
-export function helloWorld(hi) {
-    return hi + " " + "World";
-}
+export function helloWorld(hi) { return hi + " " + "World"; }
 ```
-- In the tester file, like `test-storage.js`, first import the functions you'll call
-- Then, to call a function, pass in params, or test return values use `cy.wrap(subject, options)` and `.invoke(functionName)` / `.invoke(functionName, args...)`
 ```js
-import { setNum, getNum, helloWorld } from '../../source/storage'
-
-// pass in string to helloWorld and return values
+import { helloWorld } from '../../source/storage'
+```
+```js
 cy
     .wrap({ hw: helloWorld })
     .invoke('hw', 'Hello')
         .should('be.eq', 'Hello World')  // match
-// use a setter function then check the getter function
+```
+
+### Checking Variables
+
+
+If NOT working with shadow DOMs (e.g. `storage.js`):
+```js
+// storage.js
+let my_num = 0;
+export function setNum(num) { my_num = num; }
+export function getNum() { return my_num; }
+```
+```js
+import { setNum, getNum } from '../../source/storage'
+```
+```js
 cy
     .wrap({ sn: setNum })
-    .invoke('sn', 10)
+    .invoke('sn', 10)         // set
     .wrap({ gn: getNum })
     .invoke('gn')
-        .should('be.eq', 10)
+        .should('be.eq', 10)  // get
 ```
+
+### Comparing Text/Labels
+Check text/labels by content
+```js
+it('Mode should be \'Work\'', () => {
+  cy.get('#timer-mode').then(($el) => {
+    expect($el).to.contain('WORK');
+  });
+});
+```
+
+Check text/labels by class changes
+```js
+it('Mode should be \'Work\'', () => {
+  cy.get('#timer-mode').then(($el) => {
+    expect($el).to.have.attr('class', 'work');
+  });
+});
+```
+
+### Interacting with Buttons
+To "click" a button:
+```js
+it('Button toggles when Start clicked', () => {
+  cy.get('#timer-button').click();
+  cy.get('#timer-button').then(($el) => {
+    expect($el).to.have.attr('class', 'reset');
+  });
+});
+```
+
 
 ---
 
