@@ -7,7 +7,7 @@
 - `npm run cypress_start` - open Cypress UI
 - `npm i` - install dependencies
 
----
+
 
 ## Part 1: Setup
 - Check that you have npm installed `npm -v`
@@ -16,7 +16,7 @@
 - You should see a number of tests already in the **cypress** folder: `test-pomo-finish.js`, `test-pomo-info.js`, `test-pomo-settings.js`, `test-pomo-timer.js`
 - If you are working on **finish**, **info**, **settings**, or **timer**, add your tests to those above files
 
----
+
 
 ## Part 2: Writing Cypress Tests
 ### Opening the Page
@@ -115,9 +115,11 @@ let my_num = 0;
 export function setNum(num) { my_num = num; }
 export function getNum() { return my_num; }
 ```
+
 ```js
 import { setNum, getNum } from '../../source/storage'
 ```
+
 ```js
 cy
     .wrap({ sn: setNum })
@@ -125,6 +127,38 @@ cy
     .wrap({ gn: getNum })
     .invoke('gn')
         .should('be.eq', 10)  // get
+```
+
+### Testing Events
+**Note**: all of the following should be encapsulated with a test `it()` and `describe()` <br/>
+If you want the event to listen after an action like a button click, add that action first:
+```js
+cy.get('#timer-button').click();
+```
+If you want the event to happen after some amount or be delayed, add a wait before the listener:
+```js
+cy.wait(30000);   // waits a fast 2m
+```
+Event listener code and test:
+```js
+// in pomo-timer.js
+const tickEvent = new CustomEvent('tick', {
+  bubbles: true,
+  composed: true,
+  detail: {timeRemaining: () => this.totalSeconds}
+});
+```
+
+```js
+cy.get('#pomo-timer').then(($el) => {
+  return new Cypress.Promise(resolve => {
+    const onTick = () => {
+      $el[0].removeEventListener('tick', onTick);
+      resolve();
+    };
+    $el[0].addEventListener('tick', onTick);
+  });
+});
 ```
 
 ### Comparing Text/Labels
@@ -158,7 +192,6 @@ it('Button toggles when Start clicked', () => {
 ```
 
 
----
 
 ## Part 3: Running Cypress Tests
 ### Locally
