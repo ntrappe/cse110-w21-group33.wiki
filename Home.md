@@ -23,7 +23,7 @@
     - [01-19-21-kickoff.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-19-21-kickoff) <br/>
     - [01-22-21-mentor.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-22-21-mentor)
     - [01-26-21-brainstorm-prep.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-26-21-brainstorm-prep)
-    - [01-28-21-brainstorm.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-26-21-brainstorm)
+    - [01-28-21-brainstorm.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-28-21-brainstorm)
     - [01-29-21-brainstorm-mentor.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-29-21-brainstorm-mentor)
     - [02-01-21-first-sprint.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-01-21-first-sprint)
     - [02-04-21-first-sprint-part2.md](https://github.com/ntrappe/cse110-w21-group33/wiki/02-01-21-first-sprint)
