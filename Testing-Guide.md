@@ -7,7 +7,7 @@
 - `npm run cypress_start` - open Cypress UI
 - `npm i` - install dependencies
 
-
+<br/> 
 
 ## Part 1: Setup
 - Check that you have npm installed `npm -v`
@@ -16,9 +16,31 @@
 - You should see a number of tests already in the **cypress** folder: `test-pomo-finish.js`, `test-pomo-info.js`, `test-pomo-settings.js`, `test-pomo-timer.js`
 - If you are working on **finish**, **info**, **settings**, or **timer**, add your tests to those above files
 
+<br/>
 
+## Part 2: Writing Jest Tests
+### Importing Functions
+```js
+import { setDark, getDark } from '../../source/storage';
+```
+### Testing setters and getters
+(Condensed version of the following methods)
+```js
+// in storage.js
+function getDark() { return eval(localStorage.getItem('isDark')); }
+function setDark(dark) { localStorage.setItem('isDark',dark); }
+```
+```js
+// in test-storage.js
+test('setDark to be true', () => {
+  setDark(true);
+  expect(getDark()).toBe(true);
+});
+```
 
-## Part 2: Writing Cypress Tests
+<br/>
+
+## Part 3: Writing Cypress Tests
 ### Opening the Page
 Make sure that Cypress finds the correct `index.html` path and can visit the site hosted by LiveServer.
 ```javascript
@@ -191,9 +213,9 @@ it('Button toggles when Start clicked', () => {
 });
 ```
 
+<br/>
 
-
-## Part 3: Running Cypress Tests
+## Part 4: Running Cypress Tests
 ### Locally
 - Open VSCode in **source** folder
 - Launch LiveServer with `index.html` file
