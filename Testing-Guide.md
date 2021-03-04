@@ -99,7 +99,14 @@ cy
 ```
 
 ### Checking Variables
-
+If working with shadow DOM (e.g. `pomo-timer`) to check a `this.variable`:
+```js
+it('Check that total seconds is accurate', () => {
+  cy.window().then((win) => {
+    expect(win.pomoTimer.totalSeconds).to.eq(num * 60);
+  });
+});
+```
 
 If NOT working with shadow DOMs (e.g. `storage.js`):
 ```js
