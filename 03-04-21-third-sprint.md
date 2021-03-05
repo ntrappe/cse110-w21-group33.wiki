@@ -4,7 +4,7 @@
 ### Overview
 | Date       | Time      | Type of Meeting   | Where   |
 | ---------- | --------- | ----------------- | ------- |
-| 03/04/2021 | 6pm-7pm  | Sprint Checkin, Planning | Zoom    |
+| 03/04/2021 | 6pm-7pm  | Sprint Check-In | Zoom    |
 
 ---
 
