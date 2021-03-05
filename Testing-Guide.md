@@ -20,8 +20,13 @@
 
 ## Part 2: Writing Jest Tests
 ### Importing Functions
+Using explicit import function names.
 ```js
 import { setDark, getDark } from '../../source/storage';
+```
+Using implicit functions via object import.
+```js
+import * as storageObj from '../../source/storage';
 ```
 ### Testing setters and getters
 (Condensed version of the following methods)
@@ -30,12 +35,22 @@ import { setDark, getDark } from '../../source/storage';
 function getDark() { return eval(localStorage.getItem('isDark')); }
 function setDark(dark) { localStorage.setItem('isDark',dark); }
 ```
+Using explicit import function names.
 ```js
 // in test-storage.js
 test('setDark to be true', () => {
   setDark(true);
   expect(getDark()).toBe(true);
 });
+```
+Using implicit functions via object import.
+```js
+// in test-storage.js
+test('setDark to be true', () => {
+  storageObj.setDark(true);
+  expect(storageObj.getDark()).toBe(true);
+});
+
 ```
 
 <br/>
