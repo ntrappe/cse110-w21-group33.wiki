@@ -15,7 +15,7 @@ Sprint Updates:
 * Vy - Finished unit tests for info and stats page, issue with different versions of css files and having problem of merging files of different branches
 * Steven - Waiting for everything to fall into place before working on control, has been working on testing until then
 * Richard - Worked on storage testing, which is basically done - minor issues with code coverage 
-* Michael - Worked on polishing and styling code with Brandon, integrated toggle switch to sidebar, did not finish testing but have started on it, aside from that sidebar is basically completed, was suggested to not play audio when changing volume/audio because control will handle that
+* Michael - Worked on polishing and styling code with Brandon, started Cypress testing, sidebar is basically complete, was suggested to not play audio when changing volume/audio because control will handle that
 * Felix - Added UML diagrams to wiki, is free to do anything that needs to be done
 * Brandon - Working on testing of sidebar, may need help resolving issues with testing
 * Bryant - Updated linter rules to be more flexible, checking progress with testing on each branches, looking into more CodeFactor
