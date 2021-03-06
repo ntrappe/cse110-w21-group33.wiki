@@ -75,6 +75,13 @@
     - [Lulu-exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/lulu-exercise1)
     - [Nicole-exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/nicole-exercise1)
     - [Steven-exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/steven-exercise1)
+13. Check-ins
+    - [02-17-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-17-check-in)
+- [02-17-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-17-check-in)
+- [02-17-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-17-check-in)
+- [02-17-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-17-check-in)
+- [02-17-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-17-check-in)
+- [02-17-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-17-check-in)
 
 
 
