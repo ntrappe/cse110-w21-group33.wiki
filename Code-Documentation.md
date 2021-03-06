@@ -1,5 +1,4 @@
 ### Overview of Standards
-- indentation: 4 spaces
 - line width: 100 max
 - syntax: camel case (e.g. `functionName` not `function_name`)
 - variables:
