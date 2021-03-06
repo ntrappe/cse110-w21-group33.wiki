@@ -77,11 +77,17 @@
     - [Steven-exercise1.md](https://github.com/ntrappe/cse110-w21-group33/wiki/steven-exercise1)
 13. Check-ins
     - [02-17-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-17-check-in)
-- [02-17-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-17-check-in)
-- [02-17-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-17-check-in)
-- [02-17-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-17-check-in)
-- [02-17-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-17-check-in)
-- [02-17-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-17-check-in)
+    - [02-18-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-18-check-in)
+    - [02-19-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-19-check-in)
+    - [02-22-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-22-check-in)
+    - [02-23-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-23-check-in)
+    - [02-24-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-24-check-in)
+    - [02-25-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-25-check-in)
+    - [02-26-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/02-26-check-in)
+    - [03-01-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/03-01-check-in)
+    - [03-02-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/03-02-check-in)
+    - [03-03-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/03-03-check-in)
+    - [03-04-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/03-04-check-in)
 
 
 
