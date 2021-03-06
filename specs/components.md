@@ -21,6 +21,8 @@
 	 - Set the number of progress dots, between 0 and 4
 - `setCalm(calm: boolean)`
 	 - Determines if the seconds should be included in the tab
+- `setDark(dark: boolean)`
+	 - Determines if color scheme should change to dark mode vs light mode
  
  ### Custom Events
 
