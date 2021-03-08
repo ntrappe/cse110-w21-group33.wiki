@@ -30,3 +30,26 @@
 ### `<pomo-tab>`
 - `title`: text for tab (via title element)
   - **id**: `tab`
+
+---
+
+### `<pomo-settings>`
+- `modal`: Lightbox background
+  - **id**: `modal`
+- `openButton`: Settings open button
+  - **id**: `openButton`
+- `closeButton`: Settings close button
+  - **id**: `closeButton`
+  - **class**: `button-off`
+- `workNumber`: Number input for work length
+  - **id**: `workNumber`
+- `shortBreakNumber`: Number input for shortBreak length
+  - **id**: `shortBreakNumber`
+- `longBreakNumber`: Number input for longBreak length
+  - **id**: `longBreakNumber`
+- `volumeSlide`: Range input for volume
+  - **id**: `volumeSlide`
+- `volumeNumber`: Number input for volume
+  - **id**: `volumeNumber`
+- `soundSelect`: Select input for sound option
+  - **id**: `soundSelect`
