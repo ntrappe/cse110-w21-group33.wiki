@@ -40,7 +40,6 @@
   - **id**: `openButton`
 - `closeButton`: Settings close button
   - **id**: `closeButton`
-  - **class**: `button-off`
 - `workNumber`: Number input for work length
   - **id**: `workNumber`
 - `shortBreakNumber`: Number input for shortBreak length
@@ -53,3 +52,7 @@
   - **id**: `volumeNumber`
 - `soundSelect`: Select input for sound option
   - **id**: `soundSelect`
+- `calmSwitch`: Toggle Switch for calm mode
+  - **id**: `calmSwitch`
+- `darkSwitch`: Toggle Switch for dark mode
+  - **id**: `darkSwitch`
