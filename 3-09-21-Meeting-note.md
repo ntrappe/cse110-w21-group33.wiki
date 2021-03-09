@@ -14,8 +14,9 @@
 - Richard worked on local storage, accessibility and button redesign. He will do Cypress tests.
 - Vy worked on stats and info page. She will continue working on that.
 - Ongoing issues: setting css, feature disabling, center control, bad user behavior, code styling. They are free to take and work on.
-- ADR - Red button or input bar if bad values input.
-      - Poll regards window resize.
+- ADR 
+  - Red button or input bar if bad values input.
+  - Poll regards window resize.
 
 ### Attendance
 - [x] Michael Donaldson
