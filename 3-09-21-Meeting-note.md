@@ -32,7 +32,7 @@
 - [x] Brandon Liu
 - [ ] Bryant Shao
 - [x] Steven Steiner
-- [ ] Nicole Trappe
+- [x] Nicole Trappe
 - [ ] Vy Truong
 - [x] Felix Zhang
 - [ ] Lulu Zhu
