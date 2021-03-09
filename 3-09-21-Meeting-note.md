@@ -13,6 +13,7 @@
 - Felix worked on the window resize and mobile version. He will do Cypress tests for these and also work on some other issues.
 - Richard worked on local storage, accessibility, and button redesign. He will do Cypress tests.
 - Vy worked on the stats and info page. She will continue working on that.
+- Nicole tested setDark/setCalm with timer and started doing CSS for other components
 - Ongoing issues
   - setting CSS
   - feature disabling
