@@ -11,12 +11,20 @@
 - Report and assign everyone's tasks to do
 - Brandon and Michael worked on the setting sidebar. They will work on bad user behavior.
 - Felix worked on the window resize and mobile version. He will do Cypress tests for these and also work on some other issues.
-- Richard worked on local storage, accessibility and button redesign. He will do Cypress tests.
-- Vy worked on stats and info page. She will continue working on that.
-- Ongoing issues: setting css, feature disabling, center control, bad user behavior, code styling. They are free to take and work on.
-- ADR 
+- Richard worked on local storage, accessibility, and button redesign. He will do Cypress tests.
+- Vy worked on the stats and info page. She will continue working on that.
+- Ongoing issues (They are free to take and work on.)
+  - setting CSS
+  - feature disabling
+  - center control
+  - bad user behavior
+  - code styling
+- ADR
   - Red button or input bar if bad values input.
   - Poll regards window resize.
+- Assignment due today
+  - Individual review
+  - Sprint review meeting notes
 
 ### Attendance
 - [x] Michael Donaldson
