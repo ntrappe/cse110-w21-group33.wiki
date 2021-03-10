@@ -194,7 +194,10 @@
  - Plays sounds when a time session is complete
 
 ### Public Functions
-
+- `enableSound()`
+	 - Allows the sound to be played (not currently used)
+- `disableSound()`
+	 - Prevents the sound from being played (not currently used)
 - `playSound()`
 	 - Play the current sound at the current volume
 - `setVolume(volume: number)`
