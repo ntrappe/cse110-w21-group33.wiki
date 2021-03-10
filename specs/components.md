@@ -192,6 +192,7 @@
 ### Component Content
 
  - Plays sounds when a time session is complete
+ - Has adjustable volume and source controls
 
 ### Public Functions
 - `enableSound()`
