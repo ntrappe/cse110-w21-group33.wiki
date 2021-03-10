@@ -5,7 +5,7 @@
 
 ## Context and Problem Statement
 
-[Describe the context and problem statement, e.g., in free form using two to three sentences. You may want to articulate the problem in form of a question.]
+Many users will have many different window sizes or different methodologies for how they use the Pomodoro app e.g they may want to resize the website to be as small as possible so that they can easily see the timer in the corner of their screen. How can we effectively design our resizing to most effectively accommodate all users for the best user interface possible?
 
 ## Considered Options
 
