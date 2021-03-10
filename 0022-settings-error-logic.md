@@ -7,7 +7,6 @@
 ## Context and Problem Statement
 
 What should happen if the user enters invalid input in the settings for Pomodoro lengths and volue?
-When the user enters an invalid input, the value will default to either the min or max, rather than the mid.
 
 ## Considered Options
 
