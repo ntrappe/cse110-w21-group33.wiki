@@ -64,6 +64,10 @@
     - [0021-settings-error-display.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0021-settings-error-display)
     - [0022-settings-error-logic.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0022-settings-error-logic)
     - [0023-info-page.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0023-info-page)
+    - [0024-window-resizing.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0024-window-resizing)
+    - [0025-accessibility.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0025-accessibility)
+    - [0026-keystroke-choice.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0026-keystroke-choice)
+    - [0027-button-redesign.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0027-button-redesign)
 
 10. UIs <br/>
     - [Interface Designs](https://github.com/ntrappe/cse110-w21-group33/wiki/interface-designs)
