@@ -1,74 +1,35 @@
 # Button redesign
 
-* Status: [proposed | rejected | accepted | deprecated | … | superseded by [ADR-0005](0005-example.md)] <!-- optional -->
-* Deciders: [list everyone involved in the decision] <!-- optional -->
-* Date: [YYYY-MM-DD when the decision was last updated] <!-- optional -->
-
-Technical Story: [description | ticket/issue URL] <!-- optional -->
+* Status: Accepted
+* Date: 2021-03-04
 
 ## Context and Problem Statement
 
-[Describe the context and problem statement, e.g., in free form using two to three sentences. You may want to articulate the problem in form of a question.]
-
-## Decision Drivers <!-- optional -->
-
-* [driver 1, e.g., a force, facing concern, …]
-* [driver 2, e.g., a force, facing concern, …]
-* … <!-- numbers of drivers can vary -->
+How should we design the buttons for the main aspects of the application (timer, settings, info, statistics)?
 
 ## Considered Options
 
-* [option 1]
-* [option 2]
-* [option 3]
-* … <!-- numbers of options can vary -->
+* Regular button with text
+* Icon
+* Regular button with text and icon
 
 ## Decision Outcome
 
-Chosen option: "[option 1]", because [justification. e.g., only option, which meets k.o. criterion decision driver | which resolves force force | … | comes out best (see below)].
+Chosen option: Although our prior versions were a mix of option 1 and 2, our final version of the app was decided to be a mix of option 1 and 3 instead. Any button that did not have a naturally intuitive icon associated with it in the first place will remain in the design of option 1 (timer, statistics) while buttons that used to be icons will become text with icons (settings, info) in order to provide be more accessible and intuitive for all users who may not be able to see or understand what those icons are.
 
-### Positive Consequences <!-- optional -->
+## Pros and Cons of the Options 
 
-* [e.g., improvement of quality attribute satisfaction, follow-up decisions required, …]
-* …
+### Regular button with text
 
-### Negative Consequences <!-- optional -->
+* Pros: Provides consistency with button design of timer, can be read through voice reader
+* Cons: Less visually appealing on the design aspect when done with every button
 
-* [e.g., compromising quality attribute, follow-up decisions required, …]
-* …
+### Icons
 
-## Pros and Cons of the Options <!-- optional -->
+* Pros: Provides a visually appealing presentation for the button
+* Cons: Can be considered less accessible or intuitive
 
-### [option 1]
+### Regular button with text and icon
 
-[example | description | pointer to more information | …] <!-- optional -->
-
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
-
-### [option 2]
-
-[example | description | pointer to more information | …] <!-- optional -->
-
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
-
-### [option 3]
-
-[example | description | pointer to more information | …] <!-- optional -->
-
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
-
-## Links <!-- optional -->
-
-* [Link type] [Link to ADR] <!-- example: Refined by [ADR-0005](0005-example.md) -->
-* … <!-- numbers of links can vary -->
-
-<!-- markdownlint-disable-file MD013 -->
+* Pros: Obtains the benefits of both the regular button with text and icons
+* Cons: Could be considered more "cluttered design" compared to the others
