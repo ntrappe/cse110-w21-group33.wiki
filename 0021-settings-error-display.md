@@ -24,7 +24,7 @@ Chosen option: We chose option 3, the red border alert, because it seemed like t
 ## Pros and Cons of the Options <!-- optional -->
 
 ### Window alert
-* Pros: Most explicit in its meaning
+* Pros: Simple implementation, most explicit in its meaning
 * Cons: Could be considering annoying
 
 ### Separate element for more info
