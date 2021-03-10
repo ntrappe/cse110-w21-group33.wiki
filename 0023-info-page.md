@@ -1,7 +1,7 @@
 # Info page
 
 * Status: Accepted
-* Date: 03-09-21
+* Date: 2021-03-09
 
 ## Context and Problem Statement
 
