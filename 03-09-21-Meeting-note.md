@@ -14,6 +14,7 @@
 - Richard worked on local storage, accessibility, and button redesign. He will do Cypress tests.
 - Vy worked on the stats and info page. She will continue working on that.
 - Nicole tested setDark/setCalm with timer and started doing CSS for other components
+- Lulu worked on finalizing audio code and finished Jest tests. She will complete Cypress tests for these and help on other issues.
 - Ongoing issues
   - setting CSS
   - feature disabling
