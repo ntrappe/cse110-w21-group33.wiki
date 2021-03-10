@@ -7,11 +7,9 @@
 
 We wanted a way to let the user know that we were reverting their input to a max or min value allowed. 
 
-## Decision Drivers <!-- optional -->
+## Decision Drivers
 
-* [driver 1, e.g., a force, facing concern, …]
-* [driver 2, e.g., a force, facing concern, …]
-* … <!-- numbers of drivers can vary -->
+* Wanted to allow the user to understand that there are limits on the input, not that it's broken
 
 ## Considered Options
 
