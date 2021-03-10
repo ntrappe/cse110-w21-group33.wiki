@@ -37,7 +37,7 @@
     - [02-26-21-mentor.md](https://github.com/ntrappe/cse110-w21-group33/wiki/2-26-21-mentor.md)
     - [03-01-21-meeting.md](https://github.com/ntrappe/cse110-w21-group33/wiki/03-01-21-meeting)
     - [03-04-21-third-sprint.md](https://github.com/ntrappe/cse110-w21-group33/wiki/03-04-21-third-sprint)
-    - [03-09-21-third-sprint.md](https://github.com/ntrappe/cse110-w21-group33/wiki/03-09-21-Meeting-note)
+    - [03-09-21-Meeting-note.md](https://github.com/ntrappe/cse110-w21-group33/wiki/03-09-21-Meeting-note)
 9. ADRs <br/>
     - [0000-template.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0000-template)
     - [0001-mvpfeatures.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0001-mvpfeatures)
