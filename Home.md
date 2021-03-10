@@ -62,6 +62,7 @@
     - [0019-settings-icon.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0019-settings-icon)
     - [0020-statistics.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0020-statistics)
     - [0021-red-border-on-invalid-inputs.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0021-Red-alert-on-invalid-input)
+    - [0022-min-max-defaults.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0022-min-max-defaults)
 
 10. UIs <br/>
     - [Interface Designs](https://github.com/ntrappe/cse110-w21-group33/wiki/interface-designs)
