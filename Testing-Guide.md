@@ -6,6 +6,7 @@
 - `npm run cypress_test` - run Cypress tests
 - `npm run cypress_start` - open Cypress UI
 - `npm i` - install dependencies
+- `npm run lint_test` - run the linter
 
 <br/> 
 
