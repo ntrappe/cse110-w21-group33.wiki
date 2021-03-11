@@ -171,9 +171,9 @@
 	- Get the current value for long break length
 - `setLongBreak() -> longBreak: number`
 	- Set the current value for long break length
-- 'getAccessibility(accessible: boolean)'
+- `getAccessibility(accessible: boolean)`
         - Get the current value for accessibility
-- 'setAccessibility() -> accessibility: boolean'
+- `setAccessibility() -> accessibility: boolean`
         - Set the current value for accessibility
 
 ## `Tab`
