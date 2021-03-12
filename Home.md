@@ -74,6 +74,7 @@
     - [Interface Designs](https://github.com/ntrappe/cse110-w21-group33/wiki/interface-designs)
     - [Color Choices](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/pdfs/Potential%20Color%20Choices.pdf)
     - [Miro Brainstorm](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/pdfs/brainstorm-miro-board.pdf)
+    - [Resize Handle](https://github.com/ntrappe/cse110-w21-group33/wiki/Window-Resize-and-Mobile-Version-handle)
 11. User Stories <br/>
     - [Personas](https://github.com/ntrappe/cse110-w21-group33/wiki/personas)
     - [Stories](https://github.com/ntrappe/cse110-w21-group33/wiki/user_stories)
