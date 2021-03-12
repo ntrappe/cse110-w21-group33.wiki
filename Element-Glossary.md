@@ -62,3 +62,20 @@
   - **id**: `dark-switch`
 - `accessSwitch`: Toggle Switch for accessibility
   - **id**: `access-switch`
+
+---
+
+### `<pomo-toggle>`
+- `style`: Link to external CSS style (same sheet as settings)
+  - **id**: `toggle-styles`
+- `toggleSwitch`: label that specifies toggle background size
+  - **class**: `switch`
+- `toggleSlider`: div that creates the toggle circles
+  - **class**: `slider`
+  - **id**: `${mode1}-slider (mode1 depends on which toggle: calm, dark, access)
+- `onMode`: span that displays "on" if toggle is on
+  - **class**: `on-mode`
+  - **id**: `${mode1}-mode`
+- `offMode`: span that displays "off" if toggle is off
+  - **class**: `off-mode`
+  - **id**: `${mode2}-mode`
