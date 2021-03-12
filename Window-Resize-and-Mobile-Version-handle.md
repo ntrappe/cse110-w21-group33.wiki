@@ -23,6 +23,7 @@ If the window height is lower than 500. The timer will not continue moving up an
 ![resize height 2](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/height_resize_2.PNG)
 
 3. Mobile handle
+
 If detects that the user is using a mobile device, every element will scale and translate so that the timer is in the center of the screen and it is big enough to be visible. 
 
 ![mobile timer](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/mobile_timer.PNG)
@@ -36,4 +37,5 @@ The stats page will also be bigger and translate.
 ![mobile stats](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/images/mobile_stats.PNG)
 
 4. Zoom in/out
+
 We will not handle zoom in/out because all the components can still display properly.
