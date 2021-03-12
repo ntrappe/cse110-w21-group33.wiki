@@ -34,25 +34,31 @@
 ---
 
 ### `<pomo-settings>`
-- `modal`: Lightbox background
-  - **id**: `modal`
+- `settingsModal`: Lightbox background
+  - **id**: `settings-modal`
+- `styles`: Link to external CSS for styles for settings
+  - **id**: `settings-style`
+- `sideBar`: Container that is the settings panel
+  - **id**: `settings`
 - `openButton`: Settings open button
-  - **id**: `openButton`
+  - **id**: `open-button`
 - `closeButton`: Settings close button
-  - **id**: `closeButton`
+  - **id**: `close-button`
 - `workNumber`: Number input for work length
-  - **id**: `workNumber`
+  - **id**: `work-number`
 - `shortBreakNumber`: Number input for shortBreak length
-  - **id**: `shortBreakNumber`
+  - **id**: `short-break-number`
 - `longBreakNumber`: Number input for longBreak length
-  - **id**: `longBreakNumber`
+  - **id**: `long-break-number`
 - `volumeSlide`: Range input for volume
-  - **id**: `volumeSlide`
+  - **id**: `volume-slide`
 - `volumeNumber`: Number input for volume
-  - **id**: `volumeNumber`
+  - **id**: `volume-number`
 - `soundSelect`: Select input for sound option
-  - **id**: `soundSelect`
+  - **id**: `sound-select`
 - `calmSwitch`: Toggle Switch for calm mode
-  - **id**: `calmSwitch`
+  - **id**: `calm-switch`
 - `darkSwitch`: Toggle Switch for dark mode
-  - **id**: `darkSwitch`
+  - **id**: `dark-switch`
+- `accessSwitch`: Toggle Switch for accessibility
+  - **id**: `access-switch`
