@@ -81,6 +81,8 @@
 	 - Allows info to be opened (used when timer is stopped)
  - `disableInfo()`
 	 - Prevents info from being opened (used when timer is running)
+ - `setDark(isDark: boolean)`
+	 - Determine the styling depending on the mode is light or dark
 
 ## `<Statistics/>`
 
@@ -93,6 +95,8 @@
 
 - `showModal(workCount: number: shortBreakCount: number, longBreakCount: number)`
 	- Display modal with given statistics
+- `setDark(isDark: boolean)`
+	 - Determine the styling depending on the mode is light or dark
  
 ### Custom Events
 
