@@ -40,6 +40,7 @@
     - [03-05-21-Sprint#3-Mentor-Checkin.md](https://github.com/ntrappe/cse110-w21-group33/wiki/Sprint-%233-Mentor-Checkin)
     - [03-09-21-Meeting-note.md](https://github.com/ntrappe/cse110-w21-group33/wiki/03-09-21-Meeting-note)
     - [03-11-21-Meeting-note.md](https://github.com/ntrappe/cse110-w21-group33/wiki/03-11-21-Meeting-note.md)
+    - [03-12-21-mentor.md](https://github.com/ntrappe/cse110-w21-group33/wiki/03-12-21-mentor.md)
 9. ADRs <br/>
     - [0000-template.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0000-template)
     - [0001-mvpfeatures.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0001-mvpfeatures)
