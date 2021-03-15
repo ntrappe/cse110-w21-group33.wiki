@@ -69,6 +69,7 @@
     - [0025-accessibility.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0025-accessibility)
     - [0026-keystroke-choice.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0026-keystroke-choice)
     - [0027-button-redesign.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0027-button-redesign)
+    - [0028-stat-button-functionality-change.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0028-stat-button-functionality-changes)
 
 10. UIs <br/>
     - [Interface Designs](https://github.com/ntrappe/cse110-w21-group33/wiki/interface-designs)
