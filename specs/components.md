@@ -23,6 +23,8 @@
 	 - Determines if the seconds should be included in the tab
 - `setDark(dark: boolean)`
 	 - Determines if color scheme should change to dark mode vs light mode
+- `changeTransform(transformText: string)`
+	 - For transforming the whole object
  
  ### Custom Events
 
@@ -51,6 +53,8 @@
 	 - Prevents timer-related settings from being modified (used when timer is running)
 - `loadSettings(calm: boolean, volume: number, sound: string, dark: boolean, work: number, shortBreak: number, longBreak: number)`
 	 - Set all the current input values
+- `changeTransform(buttonText, panelText, leftOffset)`
+	 - For transforming the open button, sidebar and give a left offset of the sidebar
 
  ### Custom Events
 
@@ -83,6 +87,8 @@
 	 - Prevents info from being opened (used when timer is running)
  - `setDark(isDark: boolean)`
 	 - Determine the styling depending on the mode is light or dark
+- `changeTransform(transformText: string)`
+	 - For transforming info button
 
 ## `<Statistics/>`
 
@@ -97,6 +103,8 @@
 	- Display modal with given statistics
 - `setDark(isDark: boolean)`
 	 - Determine the styling depending on the mode is light or dark
+- `changeTransform(transformText: string)`
+	 - For transforming the button
  
 ### Custom Events
 
