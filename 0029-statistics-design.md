@@ -13,6 +13,7 @@ We have already decided that we are going to implement a statistics modal that d
 * Michael's design 
 * Richard's design
 * Felix's design 
+
 See [Issue #99](https://github.com/ntrappe/cse110-w21-group33/issues/99)
 
 ## Decision Outcome
