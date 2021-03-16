@@ -9,10 +9,10 @@ We have already decided that we are going to implement a statistics modal that d
 
 ## Considered Options
 
-* Vy's design (See #99)
-* Michael's design (See #99)
-* Richard's design (See #99)
-* Felix's design (See #99)
+* Vy's design (See (#99)[https://github.com/ntrappe/cse110-w21-group33/issues/99])
+* Michael's design (See (#99)[https://github.com/ntrappe/cse110-w21-group33/issues/99])
+* Richard's design (See (#99)[https://github.com/ntrappe/cse110-w21-group33/issues/99])
+* Felix's design (See (#99)[https://github.com/ntrappe/cse110-w21-group33/issues/99])
 
 ## Decision Outcome
 
