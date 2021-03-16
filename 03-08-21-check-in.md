@@ -3,11 +3,8 @@
 |Daily Standup|8-Mar      |Steven Steiner   |Working on the control logic and wiring all of the components together.
 |Busy with other classes, going to pause for a day.                                                                           
 |None                                                                                                                                                                                            |
-|Daily Standup|8-Mar      |Richard Duong    |Worked on getting an image and text to be on the same button. Also looked into accessibility 
-|Testing                                                                                                                            
-|Time and not too sure how to mock a keystroke input in cypress                                                                                                                                                                                                |
-|Daily Standup|8-Mar      |Michael Donaldson|Did not do anything                                                                                                                
-|Possibly some ADRs unless somebody else is doing them, or any issue assigned to me                               
+|Daily Standup|8-Mar      |Richard Duong    |Worked on getting an image and text to be on the same button. Also looked into accessibility |Testing                                                                                                                            |Time and not too sure how to mock a keystroke input in cypress                                                                                                                                                                                                |
+|Daily Standup|8-Mar      |Michael Donaldson|Did not do anything                                                                                                                |Possibly some ADRs unless somebody else is doing them, or any issue assigned to me                               
 |No Answer                                                                                                                                                                                           |
 |Daily Standup|8-Mar      |Nicole Trappe    |Wrote tests for setCalm and setDark under the basic-timer-functionality branch. Wrote up Issues for Sprint #4. Started mock-ups for light mode.
 |Light mode! And add the new icon/buttons (Richard is helping). Do UI for settings
