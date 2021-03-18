@@ -14,7 +14,7 @@ What are the final functionalities of stat button? Would it end the session? Wou
 
 ## Decision Outcome
 
-Chosen option: The stat button only's functionality is to showcase the statistics (pomodoros completed, short breaks, long breaks, interrupted sessions) and will be disabled during work mode to avoid distractions.
+Chosen option: Previously called 'Finish', will now be 'Stats'. The stat button only's functionality is to showcase the statistics (pomodoros completed, short breaks, long breaks, interrupted sessions) and will be disabled during work mode to avoid distractions.
 
 ## Pros and Cons of the Options 
 
