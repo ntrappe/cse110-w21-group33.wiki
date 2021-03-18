@@ -51,8 +51,8 @@
 	 - Allows all settings to be modified (used when timer is stopped)
 - `disableSettings()`
 	 - Prevents timer-related settings from being modified (used when timer is running)
-- `loadSettings(calm: boolean, volume: number, sound: string, dark: boolean, work: number, shortBreak: number, longBreak: number)`
-	 - Set all the current input values
+- `loadSettings(calm: boolean, volume: number, sound: string, dark: boolean, work: number, shortBreak: number, longBreak: number, access: boolean)`
+	 - Set all the current input values to the states loaded by storage
 - `changeTransform(buttonText, panelText, leftOffset)`
 	 - For transforming the open button, sidebar and give a left offset of the sidebar
 - `setDark(dark: boolean)`
