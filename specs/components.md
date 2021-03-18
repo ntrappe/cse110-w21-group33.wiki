@@ -225,3 +225,14 @@
 	 - Set the volume of the audio component
 - `setSound(sound: string)`
 	 - Set the location of the sound to be played
+
+## `Resize`
+
+### Component Content
+
+ - Resize the components according to window resize and tone for mobile user
+
+### Public function
+- `resizeElements ()`
+	 - Resize every elements according to the window width and height
+           called when 'resize' or 'load' event is called
