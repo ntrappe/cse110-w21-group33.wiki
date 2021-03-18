@@ -1,4 +1,4 @@
-!!! Changed to 'Stats' button with [0028 Stats Button](https://github.com/ntrappe/cse110-w21-group33/wiki/0028-stat-button-functionality-changes)
+!!! Changed to 'Stats' button with [0020 Statistics](https://github.com/ntrappe/cse110-w21-group33/wiki/0020-statistics)
 # Finish Button
 * Status: Superceded by [ADR-0016](https://github.com/ntrappe/cse110-w21-group33/wiki/0016-statistics)
 * Deciders: Michael Donaldson, Richard Duong, Brandon Liu, Bryant Shao, Steven Steiner, Nicole Trappe, Vy Truong, Felix Zhang, Lulu Zhu
