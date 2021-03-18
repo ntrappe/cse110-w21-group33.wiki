@@ -150,10 +150,10 @@
 
 ### Public Functions
 
-- `getDayCount(count: number)`
+- `getDayCounts(count: number)`
 	- Load the count based on the current day
 	- Default to 0 if the no previous count
-- `setDayCount(count: number)`
+- `setDayCounts(count: number)`
 	- Store the count based on the current day
 - `getCalm(calm: boolean)`
 	- Get the current value for calm
