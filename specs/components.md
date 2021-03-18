@@ -221,7 +221,7 @@
 - `defaultTab()`
 	 - Resets browser tab title to the default "Pomodoro Timer"
 
-## `Sound`
+## `Sound/Audio`
 
 ### Component Content
 
