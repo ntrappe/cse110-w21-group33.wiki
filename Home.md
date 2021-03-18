@@ -109,5 +109,6 @@
     - [03-11-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/03-11-21-check-in)
     - [03-12-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/03-12-21-check-in)
     - [03-15-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/03-15-21-check-in)
+    - [03-16-21 check in](https://github.com/ntrappe/cse110-w21-group33/wiki/03-15-21-check-in)
 
 
