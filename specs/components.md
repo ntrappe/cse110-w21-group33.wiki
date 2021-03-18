@@ -55,6 +55,8 @@
 	 - Set all the current input values
 - `changeTransform(buttonText, panelText, leftOffset)`
 	 - For transforming the open button, sidebar and give a left offset of the sidebar
+- `setDark(dark: boolean)`
+         - Changes styling to dark or light mode
 
  ### Custom Events
 
@@ -72,7 +74,9 @@
 	- Dispatched when short break mode length is changed (1 to 59)
 - `longBreakSet() -> longBreak: number`
 	- Dispatched when long break mode length is changed (1 to 59)
-	
+- `accessSet() -> accessible: boolean`
+        - Dispatched when keyboard shortcut accessibility is changed (true/false)
+
 ## `<Info/>`
 
 ### Component Content
