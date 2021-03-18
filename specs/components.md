@@ -102,6 +102,8 @@
 	 - Determine the styling depending on the mode is light or dark
 - `changeTransform(transformText: string)`
 	 - For transforming info button
+- `setAccessibility(enabled: boolean)`
+         - Determines whether we can open info, setting, stats
 
 ## `<Statistics/>`
 
@@ -118,6 +120,8 @@
 	 - Determine the styling depending on the mode is light or dark
 - `changeTransform(transformText: string)`
 	 - For transforming the button
+- `setAccessibility(enabled: boolean)`
+         - Determines whether we can open info, setting, stats
  
 ### Custom Events
 
@@ -169,7 +173,7 @@
 	- Default to 'interrupts: 0, longBreak: 0, shortBreak: 0, work: 10' if the no previous count
 - `setDayCounts(counts: object)`
 	- Store the counts of the current day
-        - Takes in objects in the form of 'work: 0, shortBreak: 0, longBreak: 0, interrupts: 0'
+        - Takes in objects in the form of (#,#,#,#)
 - `getCalm(calm: boolean)`
 	- Get the current value for calm
 - `setCalm() -> calm: boolean`
