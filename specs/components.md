@@ -150,11 +150,13 @@
 
 ### Public Functions
 
-- `getDayCounts(count: number)`
-	- Load the count based on the current day
+- `getDayCounts(counts: object)`
+	- Load the counts for the current day
 	- Default to 0 if the no previous count
-- `setDayCounts(count: number)`
-	- Store the count based on the current day
+	- Default to 'interrupts: 0, longBreak: 0, shortBreak: 0, work: 10' if the no previous count
+- `setDayCounts(counts: object)`
+	- Store the counts of the current day
+        - Takes in objects in the form of 'work: 0, shortBreak: 0, longBreak: 0, interrupts: 0'
 - `getCalm(calm: boolean)`
 	- Get the current value for calm
 - `setCalm() -> calm: boolean`
