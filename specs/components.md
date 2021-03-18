@@ -62,9 +62,13 @@
 	 - For transforming the open button, sidebar and give a left offset of the sidebar
 - `setDark(dark: boolean)`
          - Changes styling to dark or light mode
+- `setAccessibility(enabled: boolean)`
+         - Determines whether we can open info, setting, stats
 
  ### Custom Events
 
+- `workSet() -> work: number`
+        - Dispatched when work mode is on
 - `calmSet() -> calm: boolean`
 	- Dispatched when calm setting is changed (true/false)
 - `volumeSet() -> volume: number`
