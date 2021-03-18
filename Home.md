@@ -4,7 +4,7 @@
 
 
 ### Navigation
-1. [Glossary](https://github.com/ntrappe/cse110-w21-group33/wiki/glossary)
+1. [Onboarding](https://github.com/ntrappe/cse110-w21-group33/wiki/Onboarding)
 2. [Roadmap](https://github.com/ntrappe/cse110-w21-group33/wiki/roadmap)
 3. Timer Architecture
     - 🚩[Components](https://github.com/ntrappe/cse110-w21-group33/wiki/components)
@@ -18,6 +18,7 @@
 7. Documentation Standards
     - [Google Styles](https://github.com/ntrappe/cse110-w21-group33/wiki/styling)
     - [Code Standards](https://github.com/ntrappe/cse110-w21-group33/wiki/Code-Documentation)
+    - [Terms Glossary]((https://github.com/ntrappe/cse110-w21-group33/wiki/glossary))
 8. Meeting Notes <br/>
     - [01-18-21-sample.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-18-21-sample) <br/>
     - [01-19-21-kickoff.md](https://github.com/ntrappe/cse110-w21-group33/wiki/01-19-21-kickoff) <br/>
