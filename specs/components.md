@@ -37,11 +37,6 @@
 - `timerTick() -> timeRemaining: number`
 	- Routinely called under setInterval to decrement timer
 	- Returns the number of seconds remaining
-- `enableTimer()`
-        - Used for allowing keyboard shortcuts
-- `disableTimer()`
-        - Used for preventing keyboard shortcuts
-
 
 ## `<Settings/>`
 
