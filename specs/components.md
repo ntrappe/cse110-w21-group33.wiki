@@ -63,7 +63,7 @@
 - `setDark(dark: boolean)`
          - Changes styling to dark or light mode
 - `setAccessibility(enabled: boolean)`
-         - Determines whether we can open info, setting, stats
+	 - Determines whether we can open info, setting, stats
 
  ### Custom Events
 
@@ -103,7 +103,7 @@
 - `changeTransform(transformText: string)`
 	 - For transforming info button
 - `setAccessibility(enabled: boolean)`
-         - Determines whether we can open info, setting, stats
+	 - Determines whether we can open info, setting, stats
 
 ## `<Statistics/>`
 
@@ -121,7 +121,7 @@
 - `changeTransform(transformText: string)`
 	 - For transforming the button
 - `setAccessibility(enabled: boolean)`
-         - Determines whether we can open info, setting, stats
+	 - Determines whether we can open info, setting, stats
  
 ### Custom Events
 
