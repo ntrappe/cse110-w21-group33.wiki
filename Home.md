@@ -74,7 +74,7 @@
     - [0027-button-redesign.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0027-button-redesign)
     - [0028-stat-button-functionality-change.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0028-stat-button-functionality-changes)
     - [0029-statistics-design.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0029-statistics-design)
-
+    - [0030-session-length-customizability.md](https://github.com/ntrappe/cse110-w21-group33/wiki/0030-session-length-customizability)
 10. UIs <br/>
     - [Interface Designs](https://github.com/ntrappe/cse110-w21-group33/wiki/interface-designs)
     - [Color Choices](https://github.com/ntrappe/cse110-w21-group33/blob/main/media/pdfs/Potential%20Color%20Choices.pdf)
