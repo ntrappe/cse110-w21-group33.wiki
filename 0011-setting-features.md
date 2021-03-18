@@ -14,6 +14,7 @@ Customization, though is not always the best choice, can offer a lot of value to
 * Ability to change audio notification sound
 * Ability to toggle between dark and light mode
 * Ability to turn calm mode on or off
+* (Update) [0025 Accessibility](https://github.com/ntrappe/cse110-w21-group33/wiki/0025-accessibility) added Ability to turn accessibility on or off
 
 ## Decision Outcome
 
