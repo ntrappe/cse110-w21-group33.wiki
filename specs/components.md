@@ -187,6 +187,10 @@
 	- Get the current value for accessibility
 - `setAccessibility() -> accessibility: boolean`
 	- Set the current value for accessibility
+- `getMode(mode: string)`
+	- Get the current timer mode
+- `setMode() -> mode: string`
+	- Set the current timer mode
 
 ## `Tab`
 
