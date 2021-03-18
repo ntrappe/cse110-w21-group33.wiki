@@ -34,9 +34,14 @@
 	- Dispatched when timer hits 0:00
 - `timerReset()`
 	- Dispatched when timer is reset
-- `tick() -> timeRemaining: number`
+- `timerTick() -> timeRemaining: number`
 	- Routinely called under setInterval to decrement timer
 	- Returns the number of seconds remaining
+- `enableTimer()`
+        - Used for allowing keyboard shortcuts
+- `disableTimer()`
+        - Used for preventing keyboard shortcuts
+
 
 ## `<Settings/>`
 
