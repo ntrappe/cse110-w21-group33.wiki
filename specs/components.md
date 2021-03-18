@@ -62,8 +62,6 @@
 
  ### Custom Events
 
-- `workSet() -> work: number`
-   - Dispatched when work mode is on
 - `calmSet() -> calm: boolean`
 	- Dispatched when calm setting is changed (true/false)
 - `volumeSet() -> volume: number`
