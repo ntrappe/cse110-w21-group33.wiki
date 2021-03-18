@@ -1,31 +1,31 @@
 # Onboarding
 
 ## Architecture
-The architecture of our app is split up as separate web components. All the code lives in the Github repository source folder. Within, we have a components folder that contains each component in separate folders with their CSS and JS files. The web components are as follows:
+The architecture of our app is split up as separate web components. All the code lives in the Github repository **`source`** folder. Within that, we have a **`components`** folder for all the components the central control unit manages. For each custom component (e.g. `timer`), they have their own component folder containing the main and helper (if applicable) JS files and css for styling.
 
-- Finish: Displays the number of pomodoros and breaks the user completed in a 24h period.
-- Info: Informational display about how to use the application.
-- Settings: Sliding display with input fields, dropdown menus, and sliders to customize the user experience.
-- Timer: Controls the pomodoro timer.
-- Toggle: Custom type of switch that turns a mode on or off.
-- Sound: Controls the sound played when work time is complete, with adjustable volume and source controls.
-- Tab: The browser tab which displays information about the mode and time remaining
-- Control: The central control unit that listens to events fired by individual components and sets their functions. It switches between modes on the timer, deals with settings changes, and utilizes local storage to save and use stashed information. 
-- Resize: Allows for resizing of the components according to the window resize and tone for mobile users.
-- Storage: Local/browser storage saves settings, the number of pomodoros, the number of short and long breaks, and interrupted work sessions  for the day. 
+- **Finish**: Displays the number of pomodoros and breaks the user completed in a 24h period.
+- **Info**: Informational display about how to use the application.
+- **Settings**: Sliding display with input fields, dropdown menus, and sliders to customize the user experience.
+- **Timer**: Controls the pomodoro timer.
+- **Toggle**: Custom type of switch that turns a mode on or off.
+- **Sound**: Controls the sound played when work time is complete, with adjustable volume and source controls.
+- **Tab**: The browser tab which displays information about the mode and time remaining
+- **Control**: The central control unit that listens to events fired by individual components and sets their functions. It switches between modes on the timer, deals with settings changes, and utilizes local storage to save and use stashed information. 
+- **Resize**: Allows for resizing of the components according to the window resize and tone for mobile users.
+- **Storage**: Local/browser storage saves settings, the number of pomodoros, the number of short and long breaks, and interrupted work sessions  for the day. 
 
-There is also a testing folder that contains all Cypress and Jest tests. We chose to use custom web components via shadowDOM to limit the visibility of each component and to have control handle the communication between each. We also use custom events wherein each component sends up a flag notifying control of a change that occurred.
+There is also a **`testing`** folder that contains all Cypress and Jest tests. We chose to use custom web components via shadowDOM to limit the visibility of each component and to have control handle the communication between each. We also use custom events wherein each component sends up a flag notifying control of a change that occurred.
 
 ## Pipeline
 ![](https://lh5.googleusercontent.com/98zToMieA5v5kqjDvpRFICDGVI2REYeVxXU6hb3rdmfwa3bTFkoMquUXQv70ZtOzVJnqMXh39hDBnS3BSzmFZlyilNeh6ukii9OFQpS8OmcN03Gp-oCuwcAd_AemDte9infydRhX)
 
 ### Developer Pipeline:
-After the developer writes their code and pushes it to their personal branch, the linter and any Jest and Cypress tests automatically run. After the tests complete, the developer can initiate a Pull Request. After being reviewed by at least two other team members, if their code needs edits, the reviewer adds comments and changes the label to “PR: Reviewed with comments” and the developer would fix their code and go through the pipeline again. If no edits are needed, the reviewer changes the label to “PR: Ready to Merge”, then the developer or the reviewer can merge the code to Main. And JSDocs automatically generates documentation for their commented JavaScript after merging to Main.
+After the developer writes their code and pushes it to their personal branch, the linter and any Jest and Cypress tests automatically run. After the tests complete, the developer can initiate a **Pull Request** and assign reviewers, linked Issues, milestones, and change the label to **`“PR: Needs Review”`**. After being reviewed by at least two other team members, if their code needs edits, the reviewer adds comments and changes the label to **`“PR: Reviewed with comments”`** and the developer would fix their code and go through the pipeline again. If no edits are needed, the reviewer changes the label to **`“PR: Ready to Merge”`**, then the developer or the reviewer can merge the code to `Main`. In the meantime, JSDocs automatically generates documentation for their commented JavaScript (e.g. function headers) after merging to `Main`.
 
-Note: JSDocs and PR: Ready to Merge are flipped in our process
+Note: JSDocs and **`PR: Ready to Merge`** are flipped in our process
 
 ### Documentation Pipeline:
-All documentation now exists in the Wiki. 
+All documentation now exists in the **`Wiki`**. 
 
 ## How to run pipeline on push
 On pushing to the project repository, Github automatically triggers actions of running the linter (eslint for Javascript files, stylelint for css files, and htmlhint for html files), code inspecting tools and unit tests. Per the coding standard, developers’ code must pass all linting tests unit tests in order to merge.
@@ -39,7 +39,7 @@ For example:
 
 ![](https://lh4.googleusercontent.com/RoOcfI8gKfBx-r_qwe0I3j6FxqW4YCkhsvcL4QhYJrnj7AtCNNz4qvBkGz3h8BjXMycpOJTst13GWjYvinp91VzMU27AZurkrjmUNR7W)
 
-In the image, the errors happen in file base.css. On the right are the line and character numbers that the errors occur, and on the left are the suggestions to fix the error
+In the image, the errors happen in file `base.css.` On the right are the line and character numbers that the errors occur, and on the left are the suggestions to fix the error
 
 For efficiency purposes, you can run linter checks locally by running npm run lint_test on the terminal.
 
@@ -115,7 +115,7 @@ Github
 
 ## Adding code and using Pull Requests
 
-The Main branch is configured to not allow direct modifications. When adding code, developers should create/use a branch for their feature. This is to ensure that developers have the freedom to experiment with their code with no permanent repercussions to the main branch and so that the main branch remains functional to all users. 
+The `Main` branch is configured to not allow direct modifications. When adding code, developers should create/use a branch for their feature. This is to ensure that developers have the freedom to experiment with their code with no permanent repercussions to the main branch and so that the main branch remains functional to all users. 
 
 After completing an issue, developers should make a Pull Request (PR) to the main branch:
 1. Navigate to your branch that you are making the PR for  
@@ -212,8 +212,8 @@ Check what branches you have
 
 You can view the app here: https://cse110team33.netlify.app/
 
-To use the app, get started by clicking Info at the top right for more information about the Pomodoro process. You can begin the timer by clicking Start, and Reset if you are unable to complete the current pomodoro cycle. 
+To use the app, get started by clicking **Info** at the top right for more information about the Pomodoro process. You can begin the timer by clicking **Start**, and **Reset** if you are unable to complete the current pomodoro cycle. 
 
-Click Settings at the top left to customize the pomodoro, including adjusting the work time, break time, switching between calm and dark mode, adjusting audio, and turning on and off accessibility. 
+Click **Settings** at the top left to customize the pomodoro, including adjusting the work time, break time, switching between calm and dark mode, adjusting audio, and turning on and off accessibility. 
 
-Click Stats at the bottom right to view all your completed pomodoros and breaks for the day. 
+Click **Stats** at the bottom right to view all your completed pomodoros and breaks for the day. 
