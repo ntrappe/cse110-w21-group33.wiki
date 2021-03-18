@@ -5,7 +5,7 @@
 
 ## Context and Problem Statement
 
-In the settings component we are adding the ability to customize certain features of your app to adapt to the individual's preferences. Should the user be able to customize the lengths of work, short breaks, and long breaks?
+In the settings component we are adding the ability to customize certain features of your app to adapt to the individual's preferences. Should the user be able to customize the lengths of work, short breaks, and long breaks, and if so, what range should we limit as the minimum and maximum of those lengths?
 
 ## Considered Options
 
