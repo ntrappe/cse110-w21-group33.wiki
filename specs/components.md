@@ -4,7 +4,7 @@
 
 `Custom Events` should be implemented by adding a custom event, and dispatching it when the specified item occurs.
 
-## `<Timer/>`
+## `Timer`
 
 ### Component Content
 
@@ -38,7 +38,7 @@
 	- Routinely called under setInterval to decrement timer
 	- Returns the number of seconds remaining
 
-## `<Settings/>`
+## `Settings`
 
 ### Component Content
 
@@ -79,7 +79,7 @@
 - `accessSet() -> accessible: boolean`
         - Dispatched when keyboard shortcut accessibility is changed (true/false)
 
-## `<Info/>`
+## `Info`
 
 ### Component Content
 
@@ -98,7 +98,7 @@
 - `setAccessibility(enabled: boolean)`
 	 - Determines whether we can open info, setting, stats
 
-## `<Statistics/>`
+## `Statistics/Finish`
 
 ### Component Content
 
@@ -248,3 +248,19 @@
 - `resizeElements ()`
 	 - Resize every elements according to the window width and height,
            called when 'resize' or 'load' event is called
+
+## `Toggle`
+
+### Component Content
+
+ - Toggle slider that controls modes
+
+### Public Functions
+
+- `setDark(dark: boolean)`
+	 - Toggles light/dark color scheme for toggle switch
+
+### Custom Events
+
+- `toggleSwitch()`
+	- Dispatched when toggle is switched
