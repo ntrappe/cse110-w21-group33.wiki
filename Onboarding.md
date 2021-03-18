@@ -17,7 +17,7 @@ The architecture of our app is split up as separate web components. All the code
 There is also a **`testing`** folder that contains all Cypress and Jest tests. We chose to use custom web components via shadowDOM to limit the visibility of each component and to have control handle the communication between each. We also use custom events wherein each component sends up a flag notifying control of a change that occurred.
 
 ## Pipeline
-![](https://lh5.googleusercontent.com/98zToMieA5v5kqjDvpRFICDGVI2REYeVxXU6hb3rdmfwa3bTFkoMquUXQv70ZtOzVJnqMXh39hDBnS3BSzmFZlyilNeh6ukii9OFQpS8OmcN03Gp-oCuwcAd_AemDte9infydRhX)
+![](https://lh6.googleusercontent.com/-t7pjYTJ4CCaoIc7l7I7uFmGPFP9sbN_RXD8A5F-VOCxWZkeu6-5uetFIPGtXzXIGqkqd7wlKLQne6L-ZqjHRijdQmtzENmXemQJ_XH2dBT8mlHZyJv4HHBQjmNz30iCsaIELi0Q)
 
 ### Developer Pipeline:
 After the developer writes their code and pushes it to their personal branch, the linter and any Jest and Cypress tests automatically run. After the tests complete, the developer can initiate a **Pull Request** and assign reviewers, linked Issues, milestones, and change the label to **`“PR: Needs Review”`**. After being reviewed by at least two other team members, if their code needs edits, the reviewer adds comments and changes the label to **`“PR: Reviewed with comments”`** and the developer would fix their code and go through the pipeline again. If no edits are needed, the reviewer changes the label to **`“PR: Ready to Merge”`**, then the developer or the reviewer can merge the code to `Main`. In the meantime, JSDocs automatically generates documentation for their commented JavaScript (e.g. function headers) after merging to `Main`.
