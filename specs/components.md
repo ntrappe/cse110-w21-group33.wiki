@@ -129,27 +129,6 @@
  - Counters for pomos completed for long break, pomos completed in total
  - Loads settings from storage and updates settings component accordingly
 
-### Public Functions
-
-- `onLoad() // Whatever method is called when page loads`
-	- `Timer.setMode("Pomodoro", 25, 0);`
-- `Timer.addEventListener("timerStart")`
-	- `Info.disableInfo();`
-	- `Settings.disableSettings();`
-- `Timer.addEventListener("timerFinish")`
-	- `// Update counters`
-	- `Timer.setMode("Short Break", 5, 0);`
-	- `Info.enableInfo();`
-	- `Settings.enableSettings();`
-- `Timer.addEventListener("timerReset")`
-	- `Info.enableInfo();`
-	- `Settings.enableSettings();`
-- `Modal.addEventListener("modalRequest")`
-	- `Info.enableInfo();`
-	- `Settings.enableSettings();`
-	- `Timer.stopTimer();`
-	- `Modal.showModal();`
-
 ## `Storage`
 
 ### Component Content
