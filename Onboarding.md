@@ -214,6 +214,8 @@ You can view the app here: https://cse110team33.netlify.app/
 
 To use the app, get started by clicking **Info** at the top right for more information about the Pomodoro process. You can begin the timer by clicking **Start**, and **Reset** if you are unable to complete the current pomodoro cycle. 
 
+The traditional Pomodoro Technique consisted of sets. Each set was divided into 4 work sessions—called pomodoros—with the first 3 followed by a short break and the final work session followed by a long break. Cirillo, the creator, used 25 minute pomodoros, 5 minute short breaks, and 15 minute long breaks. If a work session is interrupted, that Pomodoro is considered “forfeited” and the user must restart it. However, our app allows our users flexibility in modifying the lengths of these intervals to match their work styles.
+
 Click **Settings** at the top left to customize the pomodoro, including adjusting the work time, break time, switching between calm and dark mode, adjusting audio, and turning on and off accessibility. 
 
 Click **Stats** at the bottom right to view all your completed pomodoros and breaks for the day. 
