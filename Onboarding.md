@@ -74,7 +74,7 @@ Importing & Calling Explicit Functions
 
 Calling Functions via an Imported Object
 
-![](https://lh6.googleusercontent.com/zRJcozx0CGH0Dr3C8P4pqsKdi-8GPOrZyfDXnhP9hSiI-w3z9FLmevyCPC9lXXBPaGvOuNPVD4PwHqjFfit_-3XMBKCoba-JrzY2TT6C)
+![](https://lh5.googleusercontent.com/Z5fnC2lAuXXnUamSsiPF0nE-2sJVYBryD6x9FBMsVvSsGrg4xEPrkrDkbxRHxltwQoo_MT-t_hYMnlJPy_FVrTDR8oqoz6Cn8EU3iKqmkrOGkrEkuQVBTBUe8yVAxkzx7YmqpDG9)
 
 How to run locally: 
 
